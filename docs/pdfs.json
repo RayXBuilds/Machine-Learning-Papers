@@ -620,6 +620,15 @@
     "bytes": 4743274,
     "sha256": "4f89d2afd0162c91a9d7d5761d3188eb2381742e5e5751d43cc5b366cab4818b"
   },
+  "papers/foundations/1984-a-theory-of-the-learnable.md": {
+    "path": "pdfs/foundations/1984-a-theory-of-the-learnable.pdf",
+    "source_url": "https://courses.grainger.illinois.edu/ece544na/fa2014/valiant84.pdf",
+    "retrieved": "2026-11-29",
+    "version": "CACM 期刊版",
+    "pages": 9,
+    "bytes": 802152,
+    "sha256": "381ee2e774542ccec25db2e8ed59e29c67e6dd106430e90bdd2debd50df558db"
+  },
   "papers/foundations/1988-local-probability-computations.md": {
     "path": "pdfs/foundations/1988-local-probability-computations.pdf",
     "source_url": "https://www.eecis.udel.edu/~shatkay/Course/papers/Lauritzen1988.pdf",
@@ -673,6 +682,15 @@
     "pages": 11,
     "bytes": 357706,
     "sha256": "c8731b43bd0f72a0aafb40b80cc268f4193537e38265b4fddcd0d1ca0a94dd51"
+  },
+  "papers/foundations/2026-pac-learning-to-sample.md": {
+    "path": "pdfs/foundations/2026-pac-learning-to-sample.pdf",
+    "source_url": "https://arxiv.org/pdf/2611.33464v1",
+    "retrieved": "2026-11-29",
+    "version": "arXiv 2611.33464v1",
+    "pages": 50,
+    "bytes": 589107,
+    "sha256": "e88495259df18bdea28abe6f078f5ee593f8afe61cb530105cf19f7a3fe15397"
   },
   "papers/generative-models/2002-contrastive-divergence.md": {
     "path": "pdfs/generative-models/2002-contrastive-divergence.pdf",

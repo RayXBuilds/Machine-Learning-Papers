@@ -899,6 +899,15 @@
     "bytes": 1224692,
     "sha256": "6032d5a54db0ec552168a5f5295a954edea6a24d91ae03bed1e0da0d858c9fa9"
   },
+  "papers/ml-systems/2020-zero.md": {
+    "path": "pdfs/ml-systems/2020-zero.pdf",
+    "source_url": "https://arxiv.org/pdf/1910.02054v3",
+    "retrieved": "2026-11-30",
+    "version": "arXiv:1910.02054v3",
+    "pages": 24,
+    "bytes": 779206,
+    "sha256": "c531734c7d9ee647fda9b4f0e1a6abd6d58ad34e862bc945451b09032be3167e"
+  },
   "papers/ml-systems/2022-flashattention.md": {
     "path": "pdfs/ml-systems/2022-flashattention.pdf",
     "source_url": "https://arxiv.org/pdf/2205.14135",

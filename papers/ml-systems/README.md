@@ -4,7 +4,7 @@
 
 [全部主题](../README.md) · [年份导航](../../docs/years/README.md) · [学习路线](../../docs/reading-paths.md) · [首页](../../README.md)
 
-范围：分布式数据处理、编译、高效训练、推理加速与环境接口。本主题 9 篇独立导读；按子方向分组，组内按归档年份升序排列。
+范围：分布式数据处理、编译、高效训练、推理加速与环境接口。本主题 10 篇独立导读；按子方向分组，组内按归档年份升序排列。
 
 ## 数据处理与编译
 
@@ -27,6 +27,7 @@
 
 | 归档年 | 论文与导读 | PDF | 阅读问题 |
 | --- | --- | --- | --- |
+| 2020 | [ZeRO: Memory Optimizations Toward Training Trillion Parameter Models](2020-zero.md) | [PDF](../../pdfs/ml-systems/2020-zero.pdf) | 在常规数据并行训练中，四张 GPU 可以各读不同的小批次，却各自保存整套参数、梯度和 Adam 优化器状态。增加 GPU 可以提高吞吐量，但如果一份完整状态已经放不进单卡，继… |
 | 2023 | [QLoRA: Efficient Finetuning of Quantized LLMs](2023-qlora.md) | [PDF](../../pdfs/ml-systems/2023-qlora.pdf) | 微调大模型时，单卡显存究竟被基础权重、可训练参数还是优化器占用？ |
 | 2026 | [Jaxnasium: Embracing PyTrees For Any-Agent, Cross-Suite Reinforcement Learning](2026-jaxnasium.md) | [PDF](../../pdfs/ml-systems/2026-jaxnasium.pdf) | JAX 强化学习环境的接口、观测与动作结构各异，研究者往往需要为不同环境重复编写算法适配代码。 |
 

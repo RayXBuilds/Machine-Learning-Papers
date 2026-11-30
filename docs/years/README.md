@@ -4,9 +4,9 @@
 
 [首页](../../README.md) · [主题目录](../../papers/README.md) · [学习路线](../reading-paths.md)
 
-全库 146 篇独立导读。归档年沿用各条目明确说明的会议、出版或预印本口径，并非统一的首次发表年份；具体版本差异请查看导读的“年份与版本”。收录日期和核实日期不用于论文年份排序。
+全库 147 篇独立导读。归档年沿用各条目明确说明的会议、出版或预印本口径，并非统一的首次发表年份；具体版本差异请查看导读的“年份与版本”。收录日期和核实日期不用于论文年份排序。
 
-[1958（1）](#year-1958) · [1967（1）](#year-1967) · [1977（1）](#year-1977) · [1982（1）](#year-1982) · [1984（1）](#year-1984) · [1986（2）](#year-1986) · [1988（1）](#year-1988) · [1992（1）](#year-1992) · [1995（1）](#year-1995) · [1996（1）](#year-1996) · [1997（1）](#year-1997) · [1999（1）](#year-1999) · [2000（1）](#year-2000) · [2001（1）](#year-2001) · [2002（1）](#year-2002) · [2003（2）](#year-2003) · [2004（2）](#year-2004) · [2005（1）](#year-2005) · [2006（1）](#year-2006) · [2007（1）](#year-2007) · [2008（2）](#year-2008) · [2009（1）](#year-2009) · [2010（4）](#year-2010) · [2011（2）](#year-2011) · [2012（3）](#year-2012) · [2013（3）](#year-2013) · [2014（6）](#year-2014) · [2015（8）](#year-2015) · [2016（5）](#year-2016) · [2017（8）](#year-2017) · [2018（4）](#year-2018) · [2019（4）](#year-2019) · [2020（6）](#year-2020) · [2021（6）](#year-2021) · [2022（5）](#year-2022) · [2023（6）](#year-2023) · [2024（6）](#year-2024) · [2025（6）](#year-2025) · [2026（38）](#year-2026)
+[1958（1）](#year-1958) · [1967（1）](#year-1967) · [1977（1）](#year-1977) · [1982（1）](#year-1982) · [1984（1）](#year-1984) · [1986（2）](#year-1986) · [1988（1）](#year-1988) · [1992（1）](#year-1992) · [1995（1）](#year-1995) · [1996（1）](#year-1996) · [1997（1）](#year-1997) · [1999（1）](#year-1999) · [2000（1）](#year-2000) · [2001（1）](#year-2001) · [2002（1）](#year-2002) · [2003（2）](#year-2003) · [2004（2）](#year-2004) · [2005（1）](#year-2005) · [2006（1）](#year-2006) · [2007（1）](#year-2007) · [2008（2）](#year-2008) · [2009（1）](#year-2009) · [2010（4）](#year-2010) · [2011（2）](#year-2011) · [2012（3）](#year-2012) · [2013（3）](#year-2013) · [2014（6）](#year-2014) · [2015（8）](#year-2015) · [2016（5）](#year-2016) · [2017（8）](#year-2017) · [2018（4）](#year-2018) · [2019（4）](#year-2019) · [2020（7）](#year-2020) · [2021（6）](#year-2021) · [2022（5）](#year-2022) · [2023（6）](#year-2023) · [2024（6）](#year-2024) · [2025（6）](#year-2025) · [2026（38）](#year-2026)
 
 <a id="year-1958"></a>
 
@@ -315,6 +315,7 @@
 | 深度学习与表征学习 | [A Simple Framework for Contrastive Learning of Visual Representations](../../papers/deep-learning/2020-simclr.md) |
 | 深度学习与表征学习 | [Momentum Contrast for Unsupervised Visual Representation Learning](../../papers/deep-learning/2020-moco.md) |
 | 生成模型 | [Denoising Diffusion Probabilistic Models](../../papers/generative-models/2020-ddpm.md) |
+| 机器学习系统 | [ZeRO: Memory Optimizations Toward Training Trillion Parameter Models](../../papers/ml-systems/2020-zero.md) |
 | 自然语言处理与大语言模型 | [Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](../../papers/nlp/2020-rag.md) |
 | 推荐系统 | [LightGCN: Simplifying and Powering Graph Convolution Network for Recommendation](../../papers/recommender-systems/2020-lightgcn.md) |
 

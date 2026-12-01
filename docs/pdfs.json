@@ -1295,6 +1295,15 @@
     "bytes": 2744342,
     "sha256": "429a584222ffc9c318fde085f6558fd0d3a94dcba8ffe368caab8cf5dc3b6ae5"
   },
+  "papers/reinforcement-learning/2020-double-reinforcement-learning.md": {
+    "path": "pdfs/reinforcement-learning/2020-double-reinforcement-learning.pdf",
+    "source_url": "https://proceedings.mlr.press/v119/kallus20b/kallus20b.pdf",
+    "retrieved": "2026-12-01",
+    "version": "ICML 2020 会议版（PMLR 119）",
+    "pages": 11,
+    "bytes": 316397,
+    "sha256": "3ddf4d78c9fb1561390f3d5c79eb8a2e40cf1196416a133405bbf969619a78bb"
+  },
   "papers/reinforcement-learning/2021-decision-transformer.md": {
     "path": "pdfs/reinforcement-learning/2021-decision-transformer.pdf",
     "source_url": "https://arxiv.org/pdf/2106.01345",

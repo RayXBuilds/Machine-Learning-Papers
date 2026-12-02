@@ -593,6 +593,15 @@
     "bytes": 901610,
     "sha256": "84e34bd7525d8135bc18bb51898d3361deffda081d0f910270023d775a2e5a50"
   },
+  "papers/evaluation/2026-local-conformal-forecasting.md": {
+    "path": "pdfs/evaluation/2026-local-conformal-forecasting.pdf",
+    "source_url": "https://arxiv.org/pdf/2611.37953v1",
+    "retrieved": "2026-12-02",
+    "version": "arXiv:2611.37953v1",
+    "pages": 34,
+    "bytes": 2552427,
+    "sha256": "2576c000b6a1699c267078776afaa2d9f6a492b727e64092ab868ac4833c63c2"
+  },
   "papers/evaluation/2026-moval.md": {
     "path": "pdfs/evaluation/2026-moval.pdf",
     "source_url": "https://arxiv.org/pdf/2610.29262v1",

@@ -4,7 +4,7 @@
 
 [全部主题](../README.md) · [年份导航](../../docs/years/README.md) · [学习路线](../../docs/reading-paths.md) · [首页](../../README.md)
 
-范围：实验设计、A/B 测试、验证与指标。本主题 20 篇独立导读；按子方向分组，组内按归档年份升序排列。
+范围：实验设计、A/B 测试、验证与指标。本主题 21 篇独立导读；按子方向分组，组内按归档年份升序排列。
 
 ## 实验设计与数据有效性
 
@@ -26,6 +26,7 @@
 | 2026 | [Discrimination, Calibration, and Ranking: A Unified Matrix Framework](2026-discrimination-calibration-ranking.md) | [PDF](../../pdfs/evaluation/2026-discrimination-calibration-ranking.pdf) | 分类器的区分能力、概率质量和排序表现衡量不同性质。如何用一致的表示比较这些指标，并解释按类别、样本或全局聚合时的差异？ |
 | 2026 | [Estimating Performance for Safe Deployment of Machine Learning Models](2026-moval.md) | [PDF](../../pdfs/evaluation/2026-moval.pdf) | 部署数据分布发生变化、目标域没有标签时，如何估计模型表现，且不只关注总体准确率？ |
 | 2026 | [Hinted Scaling Laws](2026-hinted-scaling-laws.md) | [PDF](../../pdfs/evaluation/2026-hinted-scaling-laws.pdf) | 困难基准上，小模型准确率接近零，直接从这些得分外推大模型表现容易缺少有效信号。论文研究如何让低计算量实验提供下游准确率的预测依据。摘要 |
+| 2026 | [Local Matters: Calibration Requirements in Online Conformal Forecasting](2026-local-conformal-forecasting.md) | [PDF](../../pdfs/evaluation/2026-local-conformal-forecasting.pdf) | 设连续 100 次用电量预测中，实际值有 90 次落在预测区间内。如果其余 10 次恰好集中在负荷突变的同一天，总覆盖率仍是 90%，但那天连续多个时段都低估了不确定性。这个… |
 | 2026 | [Matchability-Aware Conformal Prediction for Open-Ended Language Model Generation](2026-caelum.md) | [PDF](../../pdfs/evaluation/2026-caelum.pdf) | 开放式生成的候选回答可能完全遗漏参考答案，导致语义预测集的实际覆盖受到候选支持集限制。论文研究这一限制如何进入共形预测保证。摘要 |
 | 2026 | [Residual Calibration via Local Feature-Space Refinement](2026-lape.md) | [PDF](../../pdfs/evaluation/2026-lape.pdf) | 全局校准可能掩盖特征空间中不同局部区域的置信度误差。 |
 

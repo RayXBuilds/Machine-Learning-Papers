@@ -26,6 +26,15 @@
     "bytes": 9758754,
     "sha256": "8da0a52216a107bb79c1a6152c887e6d1abf51d1a3c64c288aab1c983dbbd5b3"
   },
+  "papers/applications/2026-robomite.md": {
+    "path": "pdfs/applications/2026-robomite.pdf",
+    "source_url": "https://arxiv.org/pdf/2611.37041v1",
+    "retrieved": "2026-12-03",
+    "version": "arXiv:2611.37041v1",
+    "pages": 11,
+    "bytes": 3340973,
+    "sha256": "3bf7a86e5b64e6cb3284e5671db9603a372064c4798e726a58e9d79882259a82"
+  },
   "papers/applications/2026-sempair.md": {
     "path": "pdfs/applications/2026-sempair.pdf",
     "source_url": "https://arxiv.org/pdf/2611.13807v1",

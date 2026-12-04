@@ -4,7 +4,7 @@
 
 [全部主题](../README.md) · [年份导航](../../docs/years/README.md) · [学习路线](../../docs/reading-paths.md) · [首页](../../README.md)
 
-范围：分布式数据处理、编译、高效训练、推理加速与环境接口。本主题 10 篇独立导读；按子方向分组，组内按归档年份升序排列。
+范围：分布式数据处理、编译、高效训练、推理加速与环境接口。本主题 12 篇独立导读；按子方向分组，组内按归档年份升序排列。
 
 ## 数据处理与编译
 
@@ -21,7 +21,9 @@
 | 2022 | [FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness](2022-flashattention.md) | [PDF](../../pdfs/ml-systems/2022-flashattention.pdf) | 精确注意力为何常被显存读写拖慢，即使 GPU 还有足够算力？ |
 | 2023 | [Efficient Memory Management for Large Language Model Serving with PagedAttention](2023-pagedattention.md) | [PDF](../../pdfs/ml-systems/2023-pagedattention.pdf) | 并发请求的输出长度未知，提前留出连续 KV 缓存会损失多少可用显存？ |
 | 2024 | [FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision](2024-flashattention-3.md) | [PDF](../../pdfs/ml-systems/2024-flashattention-3.pdf) | 当访存已做分块优化，Hopper 上的注意力核还有哪些空闲周期？ |
+| 2026 | [KVSeal: Serving Long-Context LLMs with Losslessly Compressed KV Caches](2026-kvseal.md) | [PDF](../../pdfs/ml-systems/2026-kvseal.pdf) | 语言模型生成每个新词元时都要读取先前保存的键和值（KV）。上下文越长，这次读取搬运的数据就越多。如果要求解码后每个 BF16 数值都保留原来的比特，还有哪些字节可以省下来？ |
 | 2026 | [Phantom: Temporal Caching for Diffusion Models](2026-phantom-temporal-caching.md) | [PDF](../../pdfs/ml-systems/2026-phantom-temporal-caching.pdf) | 扩散模型跨时间步反复执行网络，产生大量相似计算。论文研究如何将相邻步的激活相似性转化为硬件执行收益。摘要 |
+| 2026 | [SealKV: Accurate Low-Bit KV Compression for Faster LLM Inference](2026-sealkv.md) | [PDF](../../pdfs/ml-systems/2026-sealkv.pdf) | 低比特 KV 缓存能减少显存占用，但推理时词元逐个到达。如果每来一个词元都要重新编码，或在注意力计算前把整块缓存解压写回显存，压缩省下的时间可能被抵消。SealKV 研究怎样… |
 
 ## 高效训练与环境接口
 

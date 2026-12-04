@@ -971,6 +971,15 @@
     "bytes": 514326,
     "sha256": "c9bc526456af6aad55a5ec4ec8edffb22f9026ff8c727574073cc2451258c437"
   },
+  "papers/ml-systems/2026-kvseal.md": {
+    "path": "pdfs/ml-systems/2026-kvseal.pdf",
+    "source_url": "https://arxiv.org/pdf/2611.40469v1",
+    "retrieved": "2026-12-04",
+    "version": "arXiv:2611.40469v1",
+    "pages": 14,
+    "bytes": 1091324,
+    "sha256": "45dc8818fc6fc5b856988b6d08f05dd0676cfd408eb0af171dfda665bf84b0c4"
+  },
   "papers/ml-systems/2026-phantom-temporal-caching.md": {
     "path": "pdfs/ml-systems/2026-phantom-temporal-caching.pdf",
     "source_url": "https://arxiv.org/pdf/2611.06019v1",
@@ -979,6 +988,15 @@
     "pages": 13,
     "bytes": 6292765,
     "sha256": "5a05b3648b62b6fe3ca0280bc8d1ce7d305e1f0994dfc3dd1382ceaa8744e691"
+  },
+  "papers/ml-systems/2026-sealkv.md": {
+    "path": "pdfs/ml-systems/2026-sealkv.pdf",
+    "source_url": "https://arxiv.org/pdf/2612.02036v1",
+    "retrieved": "2026-12-04",
+    "version": "arXiv:2612.02036v1",
+    "pages": 29,
+    "bytes": 1258784,
+    "sha256": "8ee0e966d56da95e23f05ad9b7abb7030a70ba75eca0e1a001cfbae673bce8e0"
   },
   "papers/multimodal/2003-modeling-annotated-data.md": {
     "path": "pdfs/multimodal/2003-modeling-annotated-data.pdf",

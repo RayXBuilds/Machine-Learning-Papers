@@ -4,7 +4,7 @@
 
 [全部主题](../README.md) · [年份导航](../../docs/years/README.md) · [学习路线](../../docs/reading-paths.md) · [首页](../../README.md)
 
-范围：图文对齐、图像描述与跨模态表示。本主题 5 篇独立导读；按子方向分组，组内按归档年份升序排列。
+范围：图文对齐、图像描述与跨模态表示。本主题 6 篇独立导读；按子方向分组，组内按归档年份升序排列。
 
 ## 图文建模与生成描述
 
@@ -13,6 +13,7 @@
 | 2003 | [Modeling Annotated Data](2003-modeling-annotated-data.md) | [PDF](../../pdfs/multimodal/2003-modeling-annotated-data.pdf) | 一张图像配有一组说明词，却缺少逐词对应的区域标签，怎样学习图文关系？ |
 | 2015 | [Show, Attend and Tell: Neural Image Caption Generation with Visual Attention](2015-show-attend-tell.md) | [PDF](../../pdfs/multimodal/2015-show-attend-tell.pdf) | 生成图像描述时，每个词可能对应不同区域，单一的整图表示怎样提供这种局部信息？ |
 | 2022 | [BLIP: Bootstrapping Language-Image Pre-training for Unified Vision-Language Understanding and Generation](2022-blip.md) | [PDF](../../pdfs/multimodal/2022-blip.pdf) | 同一个视觉语言模型怎样兼顾图文理解和生成，并利用标注嘈杂的网页图像？ |
+| 2026 | [Code-based Image Generation: Benchmarking, Baselines, and Improved Rewards](2026-code-based-image-generation.md) | [PDF](../../pdfs/multimodal/2026-code-based-image-generation.pdf) | 设提示词要求“红球在桌上”。绘图程序可能确实画了红球，随后却用一个不透明矩形将它完全盖住；反过来，成图中的粗略圆形也可能让评审难以识别对象。语言模型先写程序、再由渲染器出图时… |
 
 ## 图文对齐
 

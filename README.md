@@ -25,7 +25,7 @@
 | [计算机视觉](papers/computer-vision/README.md) | 图像分类、检测、跟踪、人体运动、视觉编码器 | 12 | 7 |
 | [自然语言处理与大语言模型](papers/nlp/README.md) | 文本、序列、语言模型、检索增强、适配与对齐 | 15 | 15 |
 | [生成模型](papers/generative-models/README.md) | 能量模型、VAE、GAN、自回归、扩散、流与世界模型 | 13 | 0 |
-| [多模态学习](papers/multimodal/README.md) | 图文对齐、图像描述与跨模态表示 | 5 | 0 |
+| [多模态学习](papers/multimodal/README.md) | 图文对齐、图像描述与跨模态表示 | 6 | 0 |
 | [强化学习与决策](papers/reinforcement-learning/README.md) | 策略/价值学习、Bandit、规划 | 12 | 6 |
 | [图学习与网络分析](papers/graph-learning/README.md) | 图神经网络、社区发现、链接挖掘 | 7 | 9 |
 | [推荐系统](papers/recommender-systems/README.md) | 协同过滤、矩阵分解、ALS、神经推荐 | 9 | 6 |
@@ -34,9 +34,9 @@
 | [领域应用](papers/applications/README.md) | 机器人、生物信息、金融、可持续发展、业务应用 | 6 | 20 |
 | [评估与实验方法](papers/evaluation/README.md) | 实验设计、A/B 测试、验证与指标 | 21 | 3 |
 
-截至 2026-12-04：152 篇独立导读、147 份历史 PDF。PDF 包含译文与技术资料，不代表 147 篇独立论文。后续收录同步维护目录和数量。
+截至 2026-12-05：153 篇独立导读、147 份历史 PDF。PDF 包含译文与技术资料，不代表 147 篇独立论文。后续收录同步维护目录和数量。
 
-<!-- pdf-count -->导读配套 PDF：新增文件区 152 份，复用历史文件 0 篇，尚无本地 PDF 的条目 0 篇。[逐篇查看](docs/pdf-index.md)。
+<!-- pdf-count -->导读配套 PDF：新增文件区 153 份，复用历史文件 0 篇，尚无本地 PDF 的条目 0 篇。[逐篇查看](docs/pdf-index.md)。
 
 ## 存放方式
 
@@ -63,7 +63,7 @@ docs/migration.md                     旧文件路径对照
 
 ## 持续维护
 
-四批历史补录已完成，共新增 72 篇导读。各年份篇数与未覆盖的问题见[分年总览](docs/backfill/README.md)。12 月 4 日收录 KVSeal 与 SealKV，比较长上下文推理中 KV 缓存的无损分页压缩与低比特量化。[当日导读与 PDF](docs/daily/2026/12/2026-12-04.md)
+四批历史补录已完成，共新增 72 篇导读。各年份篇数与未覆盖的问题见[分年总览](docs/backfill/README.md)。12 月 5 日收录 Pictor-27B 论文，比较用成图、绘图程序或两者共同评判生成结果的训练效果。[当日导读与 PDF](docs/daily/2026/12/2026-12-05.md)
 
 每天北京时间 11:00 由 Codex 自动任务检索、核实并精选最多 5 篇机器学习论文或技术文章。新增内容按主题存放，并登记到[每日收录](docs/daily/README.md)。没有合格新增时不生成空记录。此计划由 Codex 任务执行，仓库本身未配置 GitHub Actions 定时器。
 

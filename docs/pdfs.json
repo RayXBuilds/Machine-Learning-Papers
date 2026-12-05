@@ -1043,6 +1043,15 @@
     "bytes": 614960,
     "sha256": "2efade8de3baeffe9eba759aab9f510ea8f8ac3c365f02f0da75d9baf9ffa2db"
   },
+  "papers/multimodal/2026-code-based-image-generation.md": {
+    "path": "pdfs/multimodal/2026-code-based-image-generation.pdf",
+    "source_url": "https://arxiv.org/pdf/2612.02434v1",
+    "retrieved": "2026-12-05",
+    "version": "arXiv:2612.02434v1",
+    "pages": 21,
+    "bytes": 8725168,
+    "sha256": "6b11ee697f37b7cf5e75c9ad6e2f3a7ca566d25120b9909adaeef37efdc1afcd"
+  },
   "papers/nlp/2003-lda.md": {
     "path": "pdfs/nlp/2003-lda.pdf",
     "source_url": "https://www.jmlr.org/papers/volume3/blei03a/blei03a.pdf",

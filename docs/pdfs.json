@@ -287,6 +287,15 @@
     "bytes": 515872,
     "sha256": "4d89cf390afe2a4212c377937fa39e191bce1bd149c02b9eb308875c04d3b1fc"
   },
+  "papers/data-mining/2026-fit2mix.md": {
+    "path": "pdfs/data-mining/2026-fit2mix.pdf",
+    "source_url": "https://arxiv.org/pdf/2612.04974v1",
+    "retrieved": "2026-12-07",
+    "version": "arXiv:2612.04974v1",
+    "pages": 14,
+    "bytes": 1234147,
+    "sha256": "844f0d67d42a6deafec35a661cfc984955216852962837e69c1bd541f36e0e2f"
+  },
   "papers/data-mining/2026-imrouter.md": {
     "path": "pdfs/data-mining/2026-imrouter.pdf",
     "source_url": "https://arxiv.org/pdf/2610.39246v1",

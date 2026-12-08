@@ -4,7 +4,7 @@
 
 [全部主题](../README.md) · [年份导航](../../docs/years/README.md) · [学习路线](../../docs/reading-paths.md) · [首页](../../README.md)
 
-范围：图神经网络、社区发现、链接挖掘。本主题 7 篇独立导读；按子方向分组，组内按归档年份升序排列。
+范围：图神经网络、社区发现、链接挖掘。本主题 8 篇独立导读；按子方向分组，组内按归档年份升序排列。
 
 ## 图划分与嵌入
 
@@ -27,6 +27,7 @@
 | 归档年 | 论文与导读 | PDF | 阅读问题 |
 | --- | --- | --- | --- |
 | 2026 | [A Living Leaderboard for Graph Machine Learning](2026-living-graph-leaderboard.md) | [PDF](../../pdfs/graph-learning/2026-living-graph-leaderboard.pdf) | 图学习论文使用的数据集、基线及调参方式各异，分散的结果使读者难以判断新模型的优势是否经得起已有强基线的比较。 |
+| 2026 | [Benchmarking Graph Self-Supervised Learning for Node-Level Tasks: Insights and a Strong Baseline](2026-grasp.md) | [PDF](../../pdfs/graph-learning/2026-grasp.pdf) | 在引文图里，一篇论文的主题可能体现在它自己的词汇中，也可能体现在它引用了谁。一个自监督模型能补出缺失的词汇，并不必然意味着它也学到了引文关系。怎样判断预训练留下了哪些有助于节… |
 
 ## 跨主题阅读
 

@@ -1376,6 +1376,15 @@
     "bytes": 704784,
     "sha256": "6ff675a7b8286ca7bf8e01e4b90a41bf5c90f4c3c007e17fdb4d24e26fd05e28"
   },
+  "papers/reinforcement-learning/2023-safety-gymnasium.md": {
+    "path": "pdfs/reinforcement-learning/2023-safety-gymnasium.pdf",
+    "source_url": "https://papers.neurips.cc/paper_files/paper/2023/file/3c557a3d6a48cc99444f85e924c66753-Paper-Datasets_and_Benchmarks.pdf",
+    "retrieved": "2026-12-09",
+    "version": "NeurIPS 2023 Datasets and Benchmarks Track",
+    "pages": 30,
+    "bytes": 18772367,
+    "sha256": "96822eba0abf8b06b9da4355a1d896288fdccbdb53245fad65fe5eeea003cedb"
+  },
   "papers/reinforcement-learning/2025-deepseek-r1.md": {
     "path": "pdfs/reinforcement-learning/2025-deepseek-r1.pdf",
     "source_url": "https://arxiv.org/pdf/2501.12948",

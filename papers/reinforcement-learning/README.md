@@ -4,7 +4,7 @@
 
 [全部主题](../README.md) · [年份导航](../../docs/years/README.md) · [学习路线](../../docs/reading-paths.md) · [首页](../../README.md)
 
-范围：策略/价值学习、Bandit、规划。本主题 12 篇独立导读；按子方向分组，组内按归档年份升序排列。
+范围：策略/价值学习、Bandit、规划。本主题 13 篇独立导读；按子方向分组，组内按归档年份升序排列。
 
 ## 价值学习
 
@@ -36,6 +36,7 @@
 
 | 归档年 | 论文与导读 | PDF | 阅读问题 |
 | --- | --- | --- | --- |
+| 2023 | [Safety-Gymnasium: A Unified Safe Reinforcement Learning Benchmark](2023-safety-gymnasium.md) | [PDF](../../pdfs/reinforcement-learning/2023-safety-gymnasium.pdf) | 导航机器人可以抄近路穿过危险区域，也可以绕行。两种策略都可能到达目标，单看成功率会掩盖沿途的违规。若一个实验把进入禁区计为代价，另一个只记录是否完成任务，两者也很难直接比较。 |
 | 2026 | [Accelerating Safe Reinforcement Learning with Massive Parallelism](2026-massively-parallel-safe-rl.md) | [PDF](../../pdfs/reinforcement-learning/2026-massively-parallel-safe-rl.pdf) | 大规模并行环境常以短轨迹更新策略，但安全约束通常衡量整回合累计代价，造成估计尺度与采样分布的不匹配。摘要 |
 
 ## 跨主题阅读

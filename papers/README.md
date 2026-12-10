@@ -16,9 +16,9 @@
 | [强化学习与决策](reinforcement-learning/README.md) | 策略/价值学习、Bandit、规划 | 13 | 6 |
 | [图学习与网络分析](graph-learning/README.md) | 图神经网络、社区发现、链接挖掘 | 8 | 9 |
 | [推荐系统](recommender-systems/README.md) | 协同过滤、矩阵分解、ALS、神经推荐 | 9 | 6 |
-| [机器学习系统](ml-systems/README.md) | 分布式数据处理、编译、高效训练、推理加速与环境接口 | 12 | 10 |
+| [机器学习系统](ml-systems/README.md) | 分布式数据处理、编译、高效训练、推理加速与环境接口 | 13 | 10 |
 | [数据挖掘与数据管理](data-mining/README.md) | 异常检测、时序、流数据、模式挖掘与数据管理 | 6 | 25 |
 | [领域应用](applications/README.md) | 机器人、生物信息、金融、可持续发展、业务应用 | 6 | 20 |
 | [评估与实验方法](evaluation/README.md) | 实验设计、A/B 测试、验证与指标 | 21 | 3 |
 
-共 156 篇独立导读、147 份历史 PDF。交叉主题链接不重复计数。
+共 157 篇独立导读、147 份历史 PDF。交叉主题链接不重复计数。

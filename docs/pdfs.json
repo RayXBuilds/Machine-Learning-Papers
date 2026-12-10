@@ -926,6 +926,15 @@
     "bytes": 4447339,
     "sha256": "859a0d659d8dce46db4026224231fd2add4eddf03d2fa896b27a3783d5746972"
   },
+  "papers/ml-systems/2018-integer-only-inference.md": {
+    "path": "pdfs/ml-systems/2018-integer-only-inference.pdf",
+    "source_url": "https://openaccess.thecvf.com/content_cvpr_2018/papers/Jacob_Quantization_and_Training_CVPR_2018_paper.pdf",
+    "retrieved": "2026-12-10",
+    "version": "CVPR 2018 conference paper",
+    "pages": 10,
+    "bytes": 424336,
+    "sha256": "da05250ea738ea6507647822864f08afba0197b13e02f0f96bb48a81e40fb9ba"
+  },
   "papers/ml-systems/2018-tvm.md": {
     "path": "pdfs/ml-systems/2018-tvm.pdf",
     "source_url": "https://arxiv.org/pdf/1802.04799",

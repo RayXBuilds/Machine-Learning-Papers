@@ -4,7 +4,7 @@
 
 [全部主题](../README.md) · [年份导航](../../docs/years/README.md) · [学习路线](../../docs/reading-paths.md) · [首页](../../README.md)
 
-范围：分布式数据处理、编译、高效训练、推理加速与环境接口。本主题 12 篇独立导读；按子方向分组，组内按归档年份升序排列。
+范围：分布式数据处理、编译、高效训练、推理加速与环境接口。本主题 13 篇独立导读；按子方向分组，组内按归档年份升序排列。
 
 ## 数据处理与编译
 
@@ -18,6 +18,7 @@
 | 归档年 | 论文与导读 | PDF | 阅读问题 |
 | --- | --- | --- | --- |
 | 2016 | [EIE: Efficient Inference Engine on Compressed Deep Neural Network](2016-eie.md) | [PDF](../../pdfs/ml-systems/2016-eie.pdf) | 剪枝和权重共享压缩了全连接层，但稀疏索引与不规则访存怎样在推理时真正节省能耗？ |
+| 2018 | [Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference](2018-integer-only-inference.md) | [PDF](../../pdfs/ml-systems/2018-integer-only-inference.pdf) | 手机上的卷积网络即使把权重存成 8 位整数，也可能要在每层计算前转回浮点数。要让整数算术贯穿推理过程，需要解决两个问题：不同张量的整数刻度怎样衔接，以及训练好的网络能否承受取… |
 | 2022 | [FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness](2022-flashattention.md) | [PDF](../../pdfs/ml-systems/2022-flashattention.pdf) | 精确注意力为何常被显存读写拖慢，即使 GPU 还有足够算力？ |
 | 2023 | [Efficient Memory Management for Large Language Model Serving with PagedAttention](2023-pagedattention.md) | [PDF](../../pdfs/ml-systems/2023-pagedattention.pdf) | 并发请求的输出长度未知，提前留出连续 KV 缓存会损失多少可用显存？ |
 | 2024 | [FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision](2024-flashattention-3.md) | [PDF](../../pdfs/ml-systems/2024-flashattention-3.pdf) | 当访存已做分块优化，Hopper 上的注意力核还有哪些空闲周期？ |

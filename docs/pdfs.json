@@ -485,6 +485,15 @@
     "bytes": 8274263,
     "sha256": "dc4cc2736671bb00a0d42c2ae9e81b5c669ecd9edb3ce9347f95606a38312866"
   },
+  "papers/evaluation/2021-self-supervised-transfer.md": {
+    "path": "pdfs/evaluation/2021-self-supervised-transfer.pdf",
+    "source_url": "https://openaccess.thecvf.com/content/CVPR2021/papers/Ericsson_How_Well_Do_Self-Supervised_Models_Transfer_CVPR_2021_paper.pdf",
+    "retrieved": "2026-12-11",
+    "version": "CVPR 2021 conference paper",
+    "pages": 10,
+    "bytes": 597077,
+    "sha256": "8e859865372345812d20f6e37e12210fd7da42891551e242648ed011b1aa37d4"
+  },
   "papers/evaluation/2021-wilds.md": {
     "path": "pdfs/evaluation/2021-wilds.pdf",
     "source_url": "https://arxiv.org/pdf/2012.07421",

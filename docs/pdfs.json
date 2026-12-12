@@ -1394,6 +1394,15 @@
     "bytes": 704784,
     "sha256": "6ff675a7b8286ca7bf8e01e4b90a41bf5c90f4c3c007e17fdb4d24e26fd05e28"
   },
+  "papers/reinforcement-learning/2021-trajectory-transformer.md": {
+    "path": "pdfs/reinforcement-learning/2021-trajectory-transformer.pdf",
+    "source_url": "https://proceedings.neurips.cc/paper_files/paper/2021/file/099fe6b0b444c23836c4a5d07346082b-Paper.pdf",
+    "retrieved": "2026-12-12",
+    "version": "NeurIPS 2021 conference paper",
+    "pages": 14,
+    "bytes": 5023641,
+    "sha256": "03792f88b612f2ed573e23be2656ded6937448b5d9177c8d83a4fc58e5e5a982"
+  },
   "papers/reinforcement-learning/2023-safety-gymnasium.md": {
     "path": "pdfs/reinforcement-learning/2023-safety-gymnasium.pdf",
     "source_url": "https://papers.neurips.cc/paper_files/paper/2023/file/3c557a3d6a48cc99444f85e924c66753-Paper-Datasets_and_Benchmarks.pdf",

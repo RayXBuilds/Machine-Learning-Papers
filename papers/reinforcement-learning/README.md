@@ -4,7 +4,7 @@
 
 [全部主题](../README.md) · [年份导航](../../docs/years/README.md) · [学习路线](../../docs/reading-paths.md) · [首页](../../README.md)
 
-范围：策略/价值学习、Bandit、规划。本主题 13 篇独立导读；按子方向分组，组内按归档年份升序排列。
+范围：策略/价值学习、Bandit、规划。本主题 14 篇独立导读；按子方向分组，组内按归档年份升序排列。
 
 ## 价值学习
 
@@ -30,6 +30,7 @@
 | 2016 | [Doubly Robust Off-policy Value Evaluation for Reinforcement Learning](2016-doubly-robust-off-policy-evaluation.md) | [PDF](../../pdfs/reinforcement-learning/2016-doubly-robust-off-policy-evaluation.pdf) | 只有旧策略产生的轨迹时，怎样估计换用新策略后的平均回报？直接在拟合的环境模型里模拟，模型误差可能累积；按新旧策略选择动作的概率之比给日志加权，又可能让少数轨迹主导估计。 |
 | 2020 | [Double Reinforcement Learning for Efficient and Robust Off-Policy Evaluation](2020-double-reinforcement-learning.md) | [PDF](../../pdfs/reinforcement-learning/2020-double-reinforcement-learning.pdf) | 手里只有旧策略产生的交互日志，怎样估计换用新策略后的期望回报？如果用整段历史上的动作概率比给轨迹加权，少数轨迹可能得到很大的权重，使估计不稳定。作者问：若当前状态已包含预测下… |
 | 2021 | [Decision Transformer: Reinforcement Learning via Sequence Modeling](2021-decision-transformer.md) | [PDF](../../pdfs/reinforcement-learning/2021-decision-transformer.pdf) | 能否只用现成的轨迹，通过指定目标回报让模型生成动作？ |
+| 2021 | [Offline Reinforcement Learning as One Big Sequence Modeling Problem](2021-trajectory-transformer.md) | [PDF](../../pdfs/reinforcement-learning/2021-trajectory-transformer.pdf) | 假设手里只有过去的控制记录，每一步都记有状态、动作和奖励。要决定下一步怎么走，可以先预测几条可能的未来，再从中挑一条执行。困难在于，单步预测的误差会随规划时间累积，而离线数据… |
 | 2025 | [DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning](2025-deepseek-r1.md) | [PDF](../../pdfs/reinforcement-learning/2025-deepseek-r1.pdf) | 在答案可判定的任务上，只给结果奖励能否塑造更长的推理行为？ |
 
 ## 安全约束

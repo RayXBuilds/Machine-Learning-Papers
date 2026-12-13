@@ -4,7 +4,7 @@
 
 [全部主题](../README.md) · [年份导航](../../docs/years/README.md) · [学习路线](../../docs/reading-paths.md) · [首页](../../README.md)
 
-范围：分类、回归、集成、聚类、特征选择、主动/在线/迁移学习。本主题 12 篇独立导读；按子方向分组，组内按归档年份升序排列。
+范围：分类、回归、集成、聚类、特征选择、主动/在线/迁移学习。本主题 13 篇独立导读；按子方向分组，组内按归档年份升序排列。
 
 ## 分类与集成
 
@@ -23,6 +23,7 @@
 | 归档年 | 论文与导读 | PDF | 阅读问题 |
 | --- | --- | --- | --- |
 | 1982 | [Least Squares Quantization in PCM](1982-lloyd-quantization.md) | [PDF](../../pdfs/classical-ml/1982-lloyd-quantization.pdf) | 用有限个电平表示连续信号时，如何同时选定量化区间和各区间的代表值？ |
+| 1998 | [Nonlinear Component Analysis as a Kernel Eigenvalue Problem](1998-kernel-pca.md) | [PDF](../../pdfs/classical-ml/1998-kernel-pca.pdf) | 对一张手写数字图像做线性 PCA，每个主成分都是像素值的加权和。如果希望描述几个像素同时出现的结构，可以把像素的乘积也列为特征，但组合数会随阶数迅速增加。能否在这些非线性特征… |
 | 2008 | [Visualizing Data using t-SNE](2008-tsne.md) | [PDF](../../pdfs/classical-ml/2008-tsne.pdf) | 把高维数据画在平面上时，如何减少大量邻点挤在一起、局部关系难以辨认的问题？ |
 
 ## 表格学习与迁移

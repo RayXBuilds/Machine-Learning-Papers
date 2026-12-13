@@ -107,6 +107,15 @@
     "bytes": 334630,
     "sha256": "7e4881eb8b46ecd8723bb9ca709e200f7edaa841091b3f5e182a8a62fe8fee37"
   },
+  "papers/classical-ml/1998-kernel-pca.md": {
+    "path": "pdfs/classical-ml/1998-kernel-pca.pdf",
+    "source_url": "https://alex.smola.org/papers/1998/SchSmoMul98.pdf",
+    "retrieved": "2026-12-13",
+    "version": "Neural Computation 10(5), 1299–1319 (1998)",
+    "pages": 21,
+    "bytes": 590114,
+    "sha256": "ac778f1c3740ca0fc9b197b52766d0d99a21435aa718b9d9837c5f39abc511d8"
+  },
   "papers/classical-ml/2001-random-forests.md": {
     "path": "pdfs/classical-ml/2001-random-forests.pdf",
     "source_url": "https://link.springer.com/content/pdf/10.1023/A:1010933404324.pdf",

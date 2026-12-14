@@ -4,12 +4,13 @@
 
 [全部主题](../README.md) · [年份导航](../../docs/years/README.md) · [学习路线](../../docs/reading-paths.md) · [首页](../../README.md)
 
-范围：实验设计、A/B 测试、验证与指标。本主题 22 篇独立导读；按子方向分组，组内按归档年份升序排列。
+范围：实验设计、A/B 测试、验证与指标。本主题 23 篇独立导读；按子方向分组，组内按归档年份升序排列。
 
 ## 实验设计与数据有效性
 
 | 归档年 | 论文与导读 | PDF | 阅读问题 |
 | --- | --- | --- | --- |
+| 2006 | [Statistical Comparisons of Classifiers over Multiple Data Sets](2006-statistical-comparisons.md) | [PDF](../../pdfs/evaluation/2006-statistical-comparisons.pdf) | 四个分类器跑完同一批数据集，平均排名最好的那个究竟领先了谁？同一个数据集上十折交叉验证的训练样本彼此重叠。若把十折当成十个独立任务，就会夸大支持结论的证据量。论文讨论的是怎样… |
 | 2012 | [Practical Bayesian Optimization of Machine Learning Algorithms](2012-practical-bayesian-optimization.md) | [PDF](../../pdfs/evaluation/2012-practical-bayesian-optimization.pdf) | 一次训练可能占用数小时。已经知道几组超参数的验证误差后，下一次训练该试哪里？如果不同配置的耗时相差很大，怎样让同样的机器时间带来更多改进？ |
 | 2012 | [Random Search for Hyper-Parameter Optimization](2012-random-search.md) | [PDF](../../pdfs/evaluation/2012-random-search.pdf) | 给定固定训练预算，当只有少数超参数强烈影响结果时，网格能试到多少种真正不同的配置？ |
 | 2019 | [Do ImageNet Classifiers Generalize to ImageNet?](2019-imagenetv2.md) | [PDF](../../pdfs/evaluation/2019-imagenetv2.pdf) | 多年反复使用同一测试集后，模型进步能否在重新采集的图像上重现？ |

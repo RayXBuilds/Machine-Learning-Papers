@@ -458,6 +458,15 @@
     "bytes": 1555753,
     "sha256": "be8d7d109954d7f488fb8b94b4c6e14bfebdef68b0ca2af3b0c149cfeffbc1f7"
   },
+  "papers/evaluation/2006-statistical-comparisons.md": {
+    "path": "pdfs/evaluation/2006-statistical-comparisons.pdf",
+    "source_url": "https://www.jmlr.org/papers/volume7/demsar06a/demsar06a.pdf",
+    "retrieved": "2026-12-14",
+    "version": "JMLR 7(1), 1–30 (January 2006)",
+    "pages": 30,
+    "bytes": 273373,
+    "sha256": "aa5fa1c71338d0d380e7a97e3503ce486d4e5798069647a8d39f57a1f99a7c8c"
+  },
   "papers/evaluation/2012-practical-bayesian-optimization.md": {
     "path": "pdfs/evaluation/2012-practical-bayesian-optimization.pdf",
     "source_url": "https://proceedings.neurips.cc/paper_files/paper/2012/file/05311655a15b75fab86956663e1819cd-Paper.pdf",

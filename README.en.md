@@ -25,7 +25,7 @@ Browse subtopics within each field, use the full-library year index, or follow a
 | [Classical Machine Learning](papers/classical-ml/README.md) | Classification, regression, ensembles, clustering, feature selection, active/online/transfer learning | 13 | 34 |
 | [Deep Learning & Representation Learning](papers/deep-learning/README.md) | Training, initialization, optimization, self-supervised representations and efficient architectures | 14 | 3 |
 | [Computer Vision](papers/computer-vision/README.md) | Image classification, detection, tracking, human motion, visual encoders | 12 | 7 |
-| [Natural Language Processing & Large Language Models](papers/nlp/README.md) | Text, sequences, language models, retrieval augmentation, adaptation, alignment | 15 | 15 |
+| [Natural Language Processing & Large Language Models](papers/nlp/README.md) | Text, sequences, language models, retrieval augmentation, adaptation, alignment | 16 | 15 |
 | [Generative Models](papers/generative-models/README.md) | Energy models, VAEs, GANs, autoregression, diffusion, flows and world models | 13 | 0 |
 | [Multimodal Learning](papers/multimodal/README.md) | Image–text alignment, captioning and cross-modal representations | 6 | 0 |
 | [Reinforcement Learning & Decision-Making](papers/reinforcement-learning/README.md) | Policy and value learning, bandits, planning | 14 | 6 |
@@ -34,11 +34,11 @@ Browse subtopics within each field, use the full-library year index, or follow a
 | [Machine Learning Systems](papers/ml-systems/README.md) | Distributed data processing, compilers, efficient training, inference and environment interfaces | 13 | 10 |
 | [Data Mining & Data Management](papers/data-mining/README.md) | Anomaly detection, time series, data streams, pattern mining and data management | 6 | 25 |
 | [Domain Applications](papers/applications/README.md) | Robotics, bioinformatics, finance, sustainability, business applications | 6 | 20 |
-| [Evaluation & Experimental Methods](papers/evaluation/README.md) | Experimental design, A/B testing, validation, metrics | 23 | 3 |
+| [Evaluation & Experimental Methods](papers/evaluation/README.md) | Experimental design, A/B testing, validation, metrics | 24 | 3 |
 
-As of December 14, 2026: **161 independent reading guides and 147 archived PDFs**. The PDFs include translations and technical documents, so the file count does not represent 147 distinct papers. Indexes and counts are maintained as new entries are added.
+As of December 15, 2026: **163 independent reading guides and 147 archived PDFs**. The PDFs include translations and technical documents, so the file count does not represent 147 distinct papers. Indexes and counts are maintained as new entries are added.
 
-<!-- pdf-count -->Guide PDFs: 161 files in the new collection, 0 guides linked to archived files, 0 entries without a local PDF. [PDF index](docs/pdf-index.md).
+<!-- pdf-count -->Guide PDFs: 163 files in the new collection, 0 guides linked to archived files, 0 entries without a local PDF. [PDF index](docs/pdf-index.md).
 
 ## Repository layout
 
@@ -65,7 +65,7 @@ PDF paths have changed. The [migration guide](docs/migration.md) provides a comp
 
 ## Ongoing maintenance
 
-The four historical batches added 72 guides. The [year index](docs/backfill/README.md) lists the counts and remaining gaps. On December 14 we added Demšar’s paper on comparing classifiers across datasets, with a guide to average ranks and critical difference diagrams. [Daily guide and PDF](docs/daily/2026/12/2026-12-14.md).
+The four historical batches added 72 guides. The [year index](docs/backfill/README.md) lists the counts and remaining gaps. On December 15 we added a cross-corpus study of end-of-turn detection and the original Whisper paper on speech recognition. [Daily guides and PDFs](docs/daily/2026/12/2026-12-15.md).
 
 A Codex automation runs daily at **11:00 Beijing time (Asia/Shanghai, UTC+8)** to search for, verify, and select up to five machine learning papers or technical articles. New guides are stored by topic and linked from the [daily records](docs/daily/README.md). No empty record is created when there are no suitable additions. Scheduling is handled by the Codex task; this repository does not currently contain a GitHub Actions scheduler.
 

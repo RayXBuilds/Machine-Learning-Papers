@@ -4,7 +4,7 @@
 
 [全部主题](../README.md) · [年份导航](../../docs/years/README.md) · [学习路线](../../docs/reading-paths.md) · [首页](../../README.md)
 
-范围：文本、序列、语言模型、检索增强、适配与对齐。本主题 15 篇独立导读；按子方向分组，组内按归档年份升序排列。
+范围：文本、序列、语言模型、检索增强、适配与对齐。本主题 16 篇独立导读；按子方向分组，组内按归档年份升序排列。
 
 ## 词表示与主题模型
 
@@ -23,6 +23,7 @@
 | 2015 | [Neural Machine Translation by Jointly Learning to Align and Translate](2015-bahdanau-attention.md) | [PDF](../../pdfs/nlp/2015-bahdanau-attention.pdf) | 把整句压缩成单一向量后，译到句末时解码器如何找回与当前目标词有关的信息？ |
 | 2017 | [Attention Is All You Need](2017-transformer.md) | [PDF](../../pdfs/nlp/2017-transformer.pdf) | 如何利用注意力进行不依赖递归的序列建模？ |
 | 2019 | [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](2019-bert.md) | [PDF](../../pdfs/nlp/2019-bert.pdf) | 如何学习双向上下文表示并用于下游微调？ |
+| 2023 | [Robust Speech Recognition via Large-Scale Weak Supervision](2023-whisper.md) | [PDF](../../pdfs/nlp/2023-whisper.pdf) | 一套语音识别系统在朗读录音上表现很好，换成有背景声的访谈，错误率可能大幅上升。如果能从大量已有字幕或转写的音频中学习，模型能在多大程度上直接处理新录音，减少针对每个测试集重新… |
 
 ## 检索与知识增强
 

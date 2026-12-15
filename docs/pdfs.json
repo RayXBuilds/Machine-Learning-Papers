@@ -593,6 +593,15 @@
     "bytes": 1096132,
     "sha256": "a77a95b1a5f0463290e52de9c8002df198e8ab25f107a672342e4a0a8e38b0fc"
   },
+  "papers/evaluation/2026-end-of-turn-transfer.md": {
+    "path": "pdfs/evaluation/2026-end-of-turn-transfer.pdf",
+    "source_url": "https://arxiv.org/pdf/2612.17185v1",
+    "retrieved": "2026-12-15",
+    "version": "arXiv:2612.17185v1",
+    "pages": 16,
+    "bytes": 422772,
+    "sha256": "24b621d0514180179c3d1da66014c4e6892642217a27dbe791131cc4a4c394eb"
+  },
   "papers/evaluation/2026-evalalloc.md": {
     "path": "pdfs/evaluation/2026-evalalloc.pdf",
     "source_url": "https://arxiv.org/pdf/2610.37276v1",
@@ -1213,6 +1222,15 @@
     "pages": 14,
     "bytes": 929308,
     "sha256": "894386aafb8581f85644773b303dd7cd96377cafe5c23e1b6b442ac6f5884e7c"
+  },
+  "papers/nlp/2023-whisper.md": {
+    "path": "pdfs/nlp/2023-whisper.pdf",
+    "source_url": "https://proceedings.mlr.press/v202/radford23a/radford23a.pdf",
+    "retrieved": "2026-12-15",
+    "version": "ICML 2023, PMLR 202, 28492–28518",
+    "pages": 27,
+    "bytes": 823459,
+    "sha256": "84496ed07ac01bf3d00866a1934f81173ddbba99f7488de59bb8ae3b28f0f85e"
   },
   "papers/nlp/2025-s1.md": {
     "path": "pdfs/nlp/2025-s1.pdf",

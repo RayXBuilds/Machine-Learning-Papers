@@ -4,7 +4,7 @@
 
 [全部主题](../README.md) · [年份导航](../../docs/years/README.md) · [学习路线](../../docs/reading-paths.md) · [首页](../../README.md)
 
-范围：协同过滤、矩阵分解、ALS、神经推荐。本主题 9 篇独立导读；按子方向分组，组内按归档年份升序排列。
+范围：协同过滤、矩阵分解、ALS、神经推荐。本主题 10 篇独立导读；按子方向分组，组内按归档年份升序排列。
 
 ## 协同过滤与交互建模
 
@@ -16,6 +16,7 @@
 | 2010 | [Spectral Regularization Algorithms for Learning Large Incomplete Matrices](2010-soft-impute.md) | [PDF](../../pdfs/recommender-systems/2010-soft-impute.pdf) | 一张用户与电影的评分表里，每个人只评过少数电影。直接把空格填成零再做矩阵分解，会把“没看过”当作真实评分。作者研究如何只用已观测位置衡量拟合误差，同时利用整张表的低秩结构估计… |
 | 2017 | [Neural Collaborative Filtering](2017-ncf.md) | [PDF](../../pdfs/recommender-systems/2017-ncf.pdf) | 如何用神经网络建模用户和物品交互？ |
 | 2020 | [LightGCN: Simplifying and Powering Graph Convolution Network for Recommendation](2020-lightgcn.md) | [PDF](../../pdfs/recommender-systems/2020-lightgcn.pdf) | 只有用户和物品交互时，图卷积中的特征变换与非线性是否都对推荐有益？ |
+| 2026 | [Neighborhood-Based Collaborative Filtering Bandits](2026-neighborhood-bandits.md) | [PDF](../../pdfs/recommender-systems/2026-neighborhood-bandits.pdf) | 推荐一首歌时，相似听众的反馈很有用。可如果把他们的每次点击和曝光都按两倍计入，算法可能误以为自己已经做过更多次试验，从而过早停止探索。怎样既能借用邻居的经验，又能保留对不确定… |
 
 ## 序列与语言模型推荐
 

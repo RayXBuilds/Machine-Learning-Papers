@@ -674,6 +674,15 @@
     "bytes": 282855,
     "sha256": "5582cd1e6c067fb0e19e3d24d98afbec23c4c8b8bfe378c13ae0a465a0ad2f92"
   },
+  "papers/evaluation/2026-recommender-baselines.md": {
+    "path": "pdfs/evaluation/2026-recommender-baselines.pdf",
+    "source_url": "https://arxiv.org/pdf/2612.20728v1",
+    "retrieved": "2026-12-16",
+    "version": "arXiv:2612.20728v1",
+    "pages": 72,
+    "bytes": 765754,
+    "sha256": "9b7971c10828e52654841cb2c1c103389462bac16bdc22193ca5e67c57a2a8a0"
+  },
   "papers/foundations/1977-em-algorithm.md": {
     "path": "pdfs/foundations/1977-em-algorithm.pdf",
     "source_url": "https://cs.brown.edu/courses/csci1820/spring-2026/resources/ch4/Dempster_Laird_Rubin_1977.pdf",
@@ -1330,6 +1339,15 @@
     "pages": 35,
     "bytes": 1443012,
     "sha256": "673062a60e95d1305a0c3a8fed9b4842c06b0ee79a21d32c60ae49362f62a6c0"
+  },
+  "papers/recommender-systems/2026-neighborhood-bandits.md": {
+    "path": "pdfs/recommender-systems/2026-neighborhood-bandits.pdf",
+    "source_url": "https://arxiv.org/pdf/2612.22584v1",
+    "retrieved": "2026-12-16",
+    "version": "arXiv:2612.22584v1",
+    "pages": 17,
+    "bytes": 840175,
+    "sha256": "d27c9639106e1b9767cf1bf1b61df17fe9f770768fbd8d78ae4db2da08ae1c8f"
   },
   "papers/recommender-systems/2026-reflectrec.md": {
     "path": "pdfs/recommender-systems/2026-reflectrec.pdf",

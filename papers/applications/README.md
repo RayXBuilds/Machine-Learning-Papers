@@ -4,7 +4,7 @@
 
 [全部主题](../README.md) · [年份导航](../../docs/years/README.md) · [学习路线](../../docs/reading-paths.md) · [首页](../../README.md)
 
-范围：机器人、生物信息、金融、可持续发展、业务应用。本主题 6 篇独立导读；按子方向分组，组内按归档年份升序排列。
+范围：机器人、生物信息、金融、可持续发展、业务应用。本主题 8 篇独立导读；按子方向分组，组内按归档年份升序排列。
 
 ## 机器人与具身控制
 
@@ -12,6 +12,8 @@
 | --- | --- | --- | --- |
 | 2024 | [OpenVLA: An Open-Source Vision-Language-Action Model](2024-openvla.md) | [PDF](../../pdfs/applications/2024-openvla.pdf) | 预训练视觉语言模型如何利用多种机器人演示，并适配新的操作任务？ |
 | 2025 | [π₀: A Vision-Language-Action Flow Model for General Robot Control](2025-pi-zero.md) | [PDF](../../pdfs/applications/2025-pi-zero.pdf) | 语言指令对应连续、多步且可能有多种解的机器人动作，怎样由视觉语言表示生成这些动作？ |
+| 2026 | [CrossSafe: Towards Cross-Embodiment Latent Safety Filters](2026-crosssafe.md) | [PDF](../../pdfs/applications/2026-crosssafe.pdf) | 两台机械臂沿相同的轨迹移动夹爪，较长的连杆却可能扫到障碍物。一个过滤器能否根据整条手臂的结构判断何时需要干预，并把这种判断迁移到训练时没见过的机型？ |
+| 2026 | [Identifying Embodiment Gaps as Context for Cross-Embodiment Robotic Policy Learning](2026-inside.md) | [PDF](../../pdfs/applications/2026-inside.pdf) | 同样让夹爪前移一小段，换台机械臂，执行延迟可能变了。换个相机角度，画面里的位移也会变。把多台机器的演示放在一起训练时，策略怎样区分这两类差异？ |
 | 2026 | [Learning Robot Behavior Priors from Non-Robotic Synthetic Data](2026-synthetic-robot-priors.md) | [PDF](../../pdfs/applications/2026-synthetic-robot-priors.pdf) | 机器人行为数据收集成本高。能否先从不含真实机器人轨迹的程序化数据中学到有助于动作预测的结构？ |
 | 2026 | [RoboMite: Benchmarking Agentic Robots in Multi-Turn Manipulation with Cross-Task Dependencies](2026-robomite.md) | [PDF](../../pdfs/applications/2026-robomite.pdf) | 设机器人第一轮整理抽屉时看见一把勺子，第二轮抽屉已关上，用户才让它取勺子。即使机器人每次都能完成抓取，单独测试抓取也看不出它是否记得该打开哪个抽屉。RoboMite 把这种跨… |
 

@@ -17,6 +17,24 @@
     "bytes": 7893845,
     "sha256": "fbdfba56258bdbd220207ba63410c6c943e43a73e97a7a5a47ca0bc74204f821"
   },
+  "papers/applications/2026-crosssafe.md": {
+    "path": "pdfs/applications/2026-crosssafe.pdf",
+    "source_url": "https://arxiv.org/pdf/2609.28984v2",
+    "retrieved": "2026-12-17",
+    "version": "arXiv:2609.28984v2",
+    "pages": 13,
+    "bytes": 3478091,
+    "sha256": "b6619b5cbf85b99b37b3eece8cf197db9dd02f75d8b87eae9138d097d07f3aab"
+  },
+  "papers/applications/2026-inside.md": {
+    "path": "pdfs/applications/2026-inside.pdf",
+    "source_url": "https://arxiv.org/pdf/2612.24804v1",
+    "retrieved": "2026-12-17",
+    "version": "arXiv:2612.24804v1",
+    "pages": 27,
+    "bytes": 11941471,
+    "sha256": "c1db1c08ae927b1a39dba7075691e295c3559ad0448df09b8c30422775b023ab"
+  },
   "papers/applications/2026-phipict.md": {
     "path": "pdfs/applications/2026-phipict.pdf",
     "source_url": "https://arxiv.org/pdf/2611.18008v1",

@@ -4,7 +4,7 @@
 
 [全部主题](../README.md) · [年份导航](../../docs/years/README.md) · [学习路线](../../docs/reading-paths.md) · [首页](../../README.md)
 
-范围：网络训练、初始化、优化、自监督表征与高效结构。本主题 14 篇独立导读；按子方向分组，组内按归档年份升序排列。
+范围：网络训练、初始化、优化、自监督表征与高效结构。本主题 15 篇独立导读；按子方向分组，组内按归档年份升序排列。
 
 ## 网络训练与优化
 
@@ -16,6 +16,7 @@
 | 2014 | [Dropout: A Simple Way to Prevent Neural Networks from Overfitting](2014-dropout.md) | [PDF](../../pdfs/deep-learning/2014-dropout.pdf) | 如何在神经网络训练中使用随机丢弃进行正则化？ |
 | 2015 | [Adam: A Method for Stochastic Optimization](2015-adam.md) | [PDF](../../pdfs/deep-learning/2015-adam.pdf) | 如何利用梯度的矩估计构造自适应更新步长？ |
 | 2015 | [Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift](2015-batch-normalization.md) | [PDF](../../pdfs/deep-learning/2015-batch-normalization.pdf) | 如何在网络中计算和使用批归一化？ |
+| 2026 | [ReAdam: Reformulating Adam for Low-bit Quantization](2026-readam.md) | [PDF](../../pdfs/deep-learning/2026-readam.pdf) | Adam 为每个参数保存梯度的一阶矩和二阶矩。两组数值都可能出现极端值，分别压到很少的比特时，量化误差会影响最终更新。能否先改变保存的量，让有限的比特更好地表示每步更新？ |
 
 ## 表征与自监督
 

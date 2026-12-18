@@ -4,7 +4,7 @@
 
 [全部主题](../README.md) · [年份导航](../../docs/years/README.md) · [学习路线](../../docs/reading-paths.md) · [首页](../../README.md)
 
-范围：学习理论、优化、概率推断、图模型。本主题 9 篇独立导读；按子方向分组，组内按归档年份升序排列。
+范围：学习理论、优化、概率推断、图模型。本主题 10 篇独立导读；按子方向分组，组内按归档年份升序排列。
 
 ## 概率推断与图模型
 
@@ -13,6 +13,7 @@
 | 1977 | [Maximum Likelihood from Incomplete Data Via the EM Algorithm](1977-em-algorithm.md) | [PDF](../../pdfs/foundations/1977-em-algorithm.pdf) | 存在缺失数据或潜变量时，如何系统地计算最大似然估计？ |
 | 1988 | [Local Computations with Probabilities on Graphical Structures and Their Application to Expert Systems](1988-local-probability-computations.md) | [PDF](../../pdfs/foundations/1988-local-probability-computations.pdf) | 已知一些变量的取值后，怎样在含条件依赖的系统中更新其他变量的概率？ |
 | 2013 | [Stochastic Variational Inference](2013-stochastic-variational-inference.md) | [PDF](../../pdfs/foundations/2013-stochastic-variational-inference.pdf) | 贝叶斯模型的全批量变分更新每轮都要遍历数据，大规模语料上怎样更新全局后验近似？ |
+| 2026 | [Hartigan-EM: One-Sample Profiled Updates for Expectation-Maximization](2026-hartigan-em.md) | [PDF](../../pdfs/foundations/2026-hartigan-em.pdf) | 高斯混合模型中，EM 已经收敛，按当前均值重新分配样本不会再有变化。如果让一个样本先改变对各个簇的归属概率，同时允许簇中心跟着移动，还能找到更好的解吗？ |
 | 2026 | [Posterior contraction rates for banded approximations of Gaussian processes](2026-banded-gaussian-processes.md) | [PDF](../../pdfs/foundations/2026-banded-gaussian-processes.pdf) | 高斯过程回归的稠密矩阵计算限制了数据规模。论文研究按空间距离截断协方差后，需要保留多少邻域依赖，才能维持统计估计质量。摘要 |
 
 ## 正则化、优化与学习理论

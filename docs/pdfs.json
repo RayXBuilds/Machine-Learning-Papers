@@ -476,6 +476,15 @@
     "bytes": 1555753,
     "sha256": "be8d7d109954d7f488fb8b94b4c6e14bfebdef68b0ca2af3b0c149cfeffbc1f7"
   },
+  "papers/deep-learning/2026-readam.md": {
+    "path": "pdfs/deep-learning/2026-readam.pdf",
+    "source_url": "https://arxiv.org/pdf/2612.29311v1",
+    "retrieved": "2026-12-18",
+    "version": "arXiv:2612.29311v1",
+    "pages": 21,
+    "bytes": 1237761,
+    "sha256": "daf121810de80c81060361391dcae11913529844076b27954c5521219eb82f81"
+  },
   "papers/evaluation/2006-statistical-comparisons.md": {
     "path": "pdfs/evaluation/2006-statistical-comparisons.pdf",
     "source_url": "https://www.jmlr.org/papers/volume7/demsar06a/demsar06a.pdf",
@@ -763,6 +772,15 @@
     "pages": 30,
     "bytes": 1052160,
     "sha256": "611f52d2fc53b569101d9c0f2531a37862f7ac9c3ee89a7ff307b3eb48bf2a3a"
+  },
+  "papers/foundations/2026-hartigan-em.md": {
+    "path": "pdfs/foundations/2026-hartigan-em.pdf",
+    "source_url": "https://arxiv.org/pdf/2612.28302v1",
+    "retrieved": "2026-12-18",
+    "version": "arXiv:2612.28302v1",
+    "pages": 30,
+    "bytes": 424697,
+    "sha256": "41f83179bbb72fa7eb9fc427ea63aa981e63fbfc29de2b4da4c64949ae54e059"
   },
   "papers/foundations/2026-online-smooth-calibration-lower-bound.md": {
     "path": "pdfs/foundations/2026-online-smooth-calibration-lower-bound.pdf",

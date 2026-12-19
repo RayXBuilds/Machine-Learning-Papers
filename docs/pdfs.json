@@ -530,6 +530,15 @@
     "bytes": 8274263,
     "sha256": "dc4cc2736671bb00a0d42c2ae9e81b5c669ecd9edb3ce9347f95606a38312866"
   },
+  "papers/evaluation/2021-humaneval.md": {
+    "path": "pdfs/evaluation/2021-humaneval.pdf",
+    "source_url": "https://arxiv.org/pdf/2107.03374v2",
+    "retrieved": "2026-12-19",
+    "version": "arXiv:2107.03374v2",
+    "pages": 35,
+    "bytes": 1885177,
+    "sha256": "ebae72ea0e8a5eb2ecbccdb985aec6cc1254a7c4d29e6d4de7866db1e66c4855"
+  },
   "papers/evaluation/2021-self-supervised-transfer.md": {
     "path": "pdfs/evaluation/2021-self-supervised-transfer.pdf",
     "source_url": "https://openaccess.thecvf.com/content/CVPR2021/papers/Ericsson_How_Well_Do_Self-Supervised_Models_Transfer_CVPR_2021_paper.pdf",
@@ -691,6 +700,15 @@
     "pages": 78,
     "bytes": 47321173,
     "sha256": "e846aae6f23ffcb17f22b12a556ed0dd863ad3d3196a518de2a5ac5ddc0b5803"
+  },
+  "papers/evaluation/2026-pass-at-k-inference.md": {
+    "path": "pdfs/evaluation/2026-pass-at-k-inference.pdf",
+    "source_url": "https://arxiv.org/pdf/2612.28138v1",
+    "retrieved": "2026-12-19",
+    "version": "arXiv:2612.28138v1",
+    "pages": 18,
+    "bytes": 315254,
+    "sha256": "2677e42b79cff547839d335ff2479bf93e0c07d760639d3c861746ed469a70e8"
   },
   "papers/evaluation/2026-pretraining-disclosure.md": {
     "path": "pdfs/evaluation/2026-pretraining-disclosure.pdf",

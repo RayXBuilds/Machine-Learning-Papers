@@ -4,7 +4,7 @@
 
 [全部主题](../README.md) · [年份导航](../../docs/years/README.md) · [学习路线](../../docs/reading-paths.md) · [首页](../../README.md)
 
-范围：实验设计、A/B 测试、验证与指标。本主题 25 篇独立导读；按子方向分组，组内按归档年份升序排列。
+范围：实验设计、A/B 测试、验证与指标。本主题 27 篇独立导读；按子方向分组，组内按归档年份升序排列。
 
 ## 实验设计与数据有效性
 
@@ -29,6 +29,7 @@
 | 2017 | [On Calibration of Modern Neural Networks](2017-temperature-scaling.md) | [PDF](../../pdfs/evaluation/2017-temperature-scaling.pdf) | 分类准确率高，并不代表输出概率能反映真实正确率。本文研究神经网络的置信度校准。 |
 | 2026 | [Discrimination, Calibration, and Ranking: A Unified Matrix Framework](2026-discrimination-calibration-ranking.md) | [PDF](../../pdfs/evaluation/2026-discrimination-calibration-ranking.pdf) | 分类器的区分能力、概率质量和排序表现衡量不同性质。如何用一致的表示比较这些指标，并解释按类别、样本或全局聚合时的差异？ |
 | 2026 | [Estimating Performance for Safe Deployment of Machine Learning Models](2026-moval.md) | [PDF](../../pdfs/evaluation/2026-moval.pdf) | 部署数据分布发生变化、目标域没有标签时，如何估计模型表现，且不只关注总体准确率？ |
+| 2026 | [Finite-Sample Inference for Pass@k Differences on Fixed Language Model Benchmarks](2026-pass-at-k-inference.md) | [PDF](../../pdfs/evaluation/2026-pass-at-k-inference.pdf) | 同一套题上，模型 B 单次作答领先，允许多次尝试后却被模型 A 反超。把题目固定，只重新抽取模型答案，这个排名变化有多可靠？ |
 | 2026 | [Hinted Scaling Laws](2026-hinted-scaling-laws.md) | [PDF](../../pdfs/evaluation/2026-hinted-scaling-laws.pdf) | 困难基准上，小模型准确率接近零，直接从这些得分外推大模型表现容易缺少有效信号。论文研究如何让低计算量实验提供下游准确率的预测依据。摘要 |
 | 2026 | [Local Matters: Calibration Requirements in Online Conformal Forecasting](2026-local-conformal-forecasting.md) | [PDF](../../pdfs/evaluation/2026-local-conformal-forecasting.pdf) | 设连续 100 次用电量预测中，实际值有 90 次落在预测区间内。如果其余 10 次恰好集中在负荷突变的同一天，总覆盖率仍是 90%，但那天连续多个时段都低估了不确定性。这个… |
 | 2026 | [Matchability-Aware Conformal Prediction for Open-Ended Language Model Generation](2026-caelum.md) | [PDF](../../pdfs/evaluation/2026-caelum.pdf) | 开放式生成的候选回答可能完全遗漏参考答案，导致语义预测集的实际覆盖受到候选支持集限制。论文研究这一限制如何进入共形预测保证。摘要 |
@@ -38,6 +39,7 @@
 
 | 归档年 | 论文与导读 | PDF | 阅读问题 |
 | --- | --- | --- | --- |
+| 2021 | [Evaluating Large Language Models Trained on Code](2021-humaneval.md) | [PDF](../../pdfs/evaluation/2021-humaneval.pdf) | 同一道编程题可以有多种正确写法。给模型多次生成机会时，怎样评估其中至少有一份程序通过全部测试的概率？ |
 | 2024 | [SWE-bench: Can Language Models Resolve Real-World GitHub Issues?](2024-swe-bench.md) | [PDF](../../pdfs/evaluation/2024-swe-bench.pdf) | 单函数代码题的分数能否反映修复真实代码库问题的能力？ |
 | 2026 | [Auditing AI peer reviewers: a benchmark on real scientific papers](2026-auditing-ai-peer-reviewers.md) | [PDF](../../pdfs/evaluation/2026-auditing-ai-peer-reviewers.pdf) | AI 审稿系统能否检出客观错误，又会产生多少误报？论文将审稿能力拆成可定位的缺陷检测任务。摘要 |
 | 2026 | [Do AI Scientists Know What's New?](2026-claimnov.md) | [PDF](../../pdfs/evaluation/2026-claimnov.pdf) | AI 科研系统如何识别重复想法，同时保留含有新贡献的研究提案？整篇判定容易把局部已有成果误当作整项研究缺乏新意。 |

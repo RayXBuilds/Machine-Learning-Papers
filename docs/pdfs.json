@@ -1088,6 +1088,15 @@
     "bytes": 697391,
     "sha256": "73e785a3dc6e378d8940dbc2f682f06e1fa9b0ed26295aeb0a6e7ce6bb2f8291"
   },
+  "papers/ml-systems/2024-sglang.md": {
+    "path": "pdfs/ml-systems/2024-sglang.pdf",
+    "source_url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/724be4472168f31ba1c9ac630f15dec8-Paper-Conference.pdf",
+    "retrieved": "2026-12-20",
+    "version": "NeurIPS 2024",
+    "pages": 27,
+    "bytes": 1289331,
+    "sha256": "2c68b7634e1da07a4ff46b58af22d7227202cc06e416eabd42fc1003c935b2a1"
+  },
   "papers/ml-systems/2026-jaxnasium.md": {
     "path": "pdfs/ml-systems/2026-jaxnasium.pdf",
     "source_url": "https://arxiv.org/pdf/2610.36075v1",
@@ -1114,6 +1123,15 @@
     "pages": 13,
     "bytes": 6292765,
     "sha256": "5a05b3648b62b6fe3ca0280bc8d1ce7d305e1f0994dfc3dd1382ceaa8744e691"
+  },
+  "papers/ml-systems/2026-prefix-cache-thrashing.md": {
+    "path": "pdfs/ml-systems/2026-prefix-cache-thrashing.pdf",
+    "source_url": "https://arxiv.org/pdf/2612.29390v1",
+    "retrieved": "2026-12-20",
+    "version": "arXiv:2612.29390v1",
+    "pages": 191,
+    "bytes": 2374568,
+    "sha256": "4db1ce55167603bd9cc06629485b4761f6319c12ac85bbe149e862a20a4844cd"
   },
   "papers/ml-systems/2026-sealkv.md": {
     "path": "pdfs/ml-systems/2026-sealkv.pdf",

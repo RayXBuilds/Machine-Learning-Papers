@@ -4,9 +4,9 @@
 
 [首页](../../README.md) · [主题目录](../../papers/README.md) · [学习路线](../reading-paths.md)
 
-全库 171 篇独立导读。归档年沿用各条目明确说明的会议、出版或预印本口径，并非统一的首次发表年份；具体版本差异请查看导读的“年份与版本”。收录日期和核实日期不用于论文年份排序。
+全库 173 篇独立导读。归档年沿用各条目明确说明的会议、出版或预印本口径，并非统一的首次发表年份；具体版本差异请查看导读的“年份与版本”。收录日期和核实日期不用于论文年份排序。
 
-[1958（1）](#year-1958) · [1967（1）](#year-1967) · [1977（1）](#year-1977) · [1982（1）](#year-1982) · [1984（1）](#year-1984) · [1986（2）](#year-1986) · [1988（1）](#year-1988) · [1992（1）](#year-1992) · [1995（1）](#year-1995) · [1996（1）](#year-1996) · [1997（1）](#year-1997) · [1998（1）](#year-1998) · [1999（1）](#year-1999) · [2000（1）](#year-2000) · [2001（1）](#year-2001) · [2002（1）](#year-2002) · [2003（2）](#year-2003) · [2004（2）](#year-2004) · [2005（1）](#year-2005) · [2006（2）](#year-2006) · [2007（1）](#year-2007) · [2008（2）](#year-2008) · [2009（1）](#year-2009) · [2010（4）](#year-2010) · [2011（2）](#year-2011) · [2012（3）](#year-2012) · [2013（3）](#year-2013) · [2014（6）](#year-2014) · [2015（8）](#year-2015) · [2016（5）](#year-2016) · [2017（8）](#year-2017) · [2018（5）](#year-2018) · [2019（4）](#year-2019) · [2020（8）](#year-2020) · [2021（9）](#year-2021) · [2022（5）](#year-2022) · [2023（8）](#year-2023) · [2024（6）](#year-2024) · [2025（6）](#year-2025) · [2026（53）](#year-2026)
+[1958（1）](#year-1958) · [1967（1）](#year-1967) · [1977（1）](#year-1977) · [1982（1）](#year-1982) · [1984（1）](#year-1984) · [1986（2）](#year-1986) · [1988（1）](#year-1988) · [1992（1）](#year-1992) · [1995（1）](#year-1995) · [1996（1）](#year-1996) · [1997（1）](#year-1997) · [1998（1）](#year-1998) · [1999（1）](#year-1999) · [2000（1）](#year-2000) · [2001（1）](#year-2001) · [2002（1）](#year-2002) · [2003（2）](#year-2003) · [2004（2）](#year-2004) · [2005（1）](#year-2005) · [2006（2）](#year-2006) · [2007（1）](#year-2007) · [2008（2）](#year-2008) · [2009（1）](#year-2009) · [2010（4）](#year-2010) · [2011（2）](#year-2011) · [2012（3）](#year-2012) · [2013（3）](#year-2013) · [2014（6）](#year-2014) · [2015（8）](#year-2015) · [2016（5）](#year-2016) · [2017（8）](#year-2017) · [2018（5）](#year-2018) · [2019（4）](#year-2019) · [2020（8）](#year-2020) · [2021（9）](#year-2021) · [2022（5）](#year-2022) · [2023（8）](#year-2023) · [2024（7）](#year-2024) · [2025（6）](#year-2025) · [2026（54）](#year-2026)
 
 <a id="year-1958"></a>
 
@@ -384,6 +384,7 @@
 | 评估与实验方法 | [SWE-bench: Can Language Models Resolve Real-World GitHub Issues?](../../papers/evaluation/2024-swe-bench.md) |
 | 生成模型 | [Genie: Generative Interactive Environments](../../papers/generative-models/2024-genie.md) |
 | 机器学习系统 | [FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision](../../papers/ml-systems/2024-flashattention-3.md) |
+| 机器学习系统 | [SGLang: Efficient Execution of Structured Language Model Programs](../../papers/ml-systems/2024-sglang.md) |
 | 推荐系统 | [Actions Speak Louder than Words: Trillion-Parameter Sequential Transducers for Generative Recommendations](../../papers/recommender-systems/2024-hstu.md) |
 
 <a id="year-2025"></a>
@@ -450,6 +451,7 @@
 | 机器学习系统 | [Jaxnasium: Embracing PyTrees For Any-Agent, Cross-Suite Reinforcement Learning](../../papers/ml-systems/2026-jaxnasium.md) |
 | 机器学习系统 | [KVSeal: Serving Long-Context LLMs with Losslessly Compressed KV Caches](../../papers/ml-systems/2026-kvseal.md) |
 | 机器学习系统 | [Phantom: Temporal Caching for Diffusion Models](../../papers/ml-systems/2026-phantom-temporal-caching.md) |
+| 机器学习系统 | [Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving](../../papers/ml-systems/2026-prefix-cache-thrashing.md) |
 | 机器学习系统 | [SealKV: Accurate Low-Bit KV Compression for Faster LLM Inference](../../papers/ml-systems/2026-sealkv.md) |
 | 多模态学习 | [Code-based Image Generation: Benchmarking, Baselines, and Improved Rewards](../../papers/multimodal/2026-code-based-image-generation.md) |
 | 自然语言处理与大语言模型 | [Reducing Representational Interference in Retrieval Embeddings with Trainable Prefix Tokens](../../papers/nlp/2026-dump-retrieval-prefix-tokens.md) |

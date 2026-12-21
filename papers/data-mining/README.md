@@ -4,13 +4,15 @@
 
 [全部主题](../README.md) · [年份导航](../../docs/years/README.md) · [学习路线](../../docs/reading-paths.md) · [首页](../../README.md)
 
-范围：异常检测、时序、流数据、模式挖掘与数据管理。本主题 6 篇独立导读；按子方向分组，组内按归档年份升序排列。
+范围：异常检测、时序、流数据、模式挖掘与数据管理。本主题 8 篇独立导读；按子方向分组，组内按归档年份升序排列。
 
 ## 异常检测
 
 | 归档年 | 论文与导读 | PDF | 阅读问题 |
 | --- | --- | --- | --- |
 | 2008 | [Isolation Forest](2008-isolation-forest.md) | [PDF](../../pdfs/data-mining/2008-isolation-forest.pdf) | 在缺少异常标签时，能否直接判断一个点有多容易被隔离？ |
+| 2018 | [Deep One-Class Classification](2018-deep-svdd.md) | [PDF](../../pdfs/data-mining/2018-deep-svdd.pdf) | 假设训练时只有手写数字 3，测试时要识别混进来的其他数字。没有异常样本作对照，能否学到一种表示，让新的 3 集中在同一区域，其他数字落在外面？ |
+| 2026 | [Understanding Deep One-Class Classification: A Training-Dynamics Viewpoint](2026-one-class-dynamics.md) | [PDF](../../pdfs/data-mining/2026-one-class-dynamics.pdf) | 只用正常样本训练，为什么有些异常样本也会被拉到正常区域？两个最终得分相同的漏检样本，可能一个在训练开始前就靠近中心，另一个却是在训练中逐渐移过去的。 |
 
 ## 时序预测与验证
 

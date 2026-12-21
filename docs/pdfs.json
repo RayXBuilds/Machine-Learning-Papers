@@ -305,6 +305,15 @@
     "bytes": 258040,
     "sha256": "188a224c40786174ae6c9037d4a64e2ead1bf5bd1eb6da6334b42d3271021862"
   },
+  "papers/data-mining/2018-deep-svdd.md": {
+    "path": "pdfs/data-mining/2018-deep-svdd.pdf",
+    "source_url": "https://proceedings.mlr.press/v80/ruff18a/ruff18a.pdf",
+    "retrieved": "2026-12-21",
+    "version": "ICML 2018, PMLR 80",
+    "pages": 10,
+    "bytes": 673298,
+    "sha256": "077d0123efdb9b76c82a5b8522c2d2cc449302e6d764c80c8bcf7e5e3717c7d4"
+  },
   "papers/data-mining/2026-falsifiable-compositional-forecasting.md": {
     "path": "pdfs/data-mining/2026-falsifiable-compositional-forecasting.pdf",
     "source_url": "https://arxiv.org/pdf/2611.25388v1",
@@ -340,6 +349,15 @@
     "pages": 39,
     "bytes": 1409345,
     "sha256": "e79be1543d385d2705ae276d406b61809703b4178c70f035f3d83ca881219d4f"
+  },
+  "papers/data-mining/2026-one-class-dynamics.md": {
+    "path": "pdfs/data-mining/2026-one-class-dynamics.pdf",
+    "source_url": "https://arxiv.org/pdf/2612.29385v1",
+    "retrieved": "2026-12-21",
+    "version": "arXiv:2612.29385v1",
+    "pages": 40,
+    "bytes": 4993719,
+    "sha256": "f627ebc95cbec9022fb869923881bbe20abb7b48e4947cfe80b9f4e2e6d1c12f"
   },
   "papers/data-mining/2026-series-wise-cross-validation.md": {
     "path": "pdfs/data-mining/2026-series-wise-cross-validation.pdf",

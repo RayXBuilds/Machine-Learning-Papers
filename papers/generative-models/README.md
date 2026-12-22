@@ -4,7 +4,7 @@
 
 [全部主题](../README.md) · [年份导航](../../docs/years/README.md) · [学习路线](../../docs/reading-paths.md) · [首页](../../README.md)
 
-范围：能量模型、VAE、GAN、自回归、扩散、流与世界模型。本主题 13 篇独立导读；按子方向分组，组内按归档年份升序排列。
+范围：能量模型、VAE、GAN、自回归、扩散、流与世界模型。本主题 15 篇独立导读；按子方向分组，组内按归档年份升序排列。
 
 ## 能量模型、变分与自回归
 
@@ -30,8 +30,10 @@
 | 2020 | [Denoising Diffusion Probabilistic Models](2020-ddpm.md) | [PDF](../../pdfs/generative-models/2020-ddpm.pdf) | 如何通过逐步加噪和反向去噪建立生成过程？ |
 | 2022 | [High-Resolution Image Synthesis with Latent Diffusion Models](2022-latent-diffusion.md) | [PDF](../../pdfs/generative-models/2022-latent-diffusion.pdf) | 如何在压缩潜空间中执行带条件的扩散生成？ |
 | 2023 | [Consistency Models](2023-consistency-models.md) | [PDF](../../pdfs/generative-models/2023-consistency-models.pdf) | 扩散采样反复求解去噪轨迹，能否一步就预测同一条轨迹的终点？ |
+| 2023 | [Flow Matching for Generative Modeling](2023-flow-matching.md) | [PDF](../../pdfs/generative-models/2023-flow-matching.pdf) | 要把一团高斯噪声逐渐变成图像，模型需要知道每个时刻、每个位置该往哪里移动。能否在训练时只抽取轨迹中间的一个点，就教会模型预测那里的速度？ |
 | 2024 | [Genie: Generative Interactive Environments](2024-genie.md) | [PDF](../../pdfs/generative-models/2024-genie.pdf) | 没有记录操作者的按键，能否仅凭视频学出可交互环境？ |
 | 2025 | [Mean Flows for One-step Generative Modeling](2025-meanflow.md) | [PDF](../../pdfs/generative-models/2025-meanflow.pdf) | 若希望从噪声一步跳到样本，训练时应学局部速度还是一段时间内的平均位移？ |
+| 2026 | [A Bias-Variance Perspective on Diffusion Models and Flow Matching](2026-flow-matching-risk.md) | [PDF](../../pdfs/generative-models/2026-flow-matching-risk.pdf) | 两种生成方法都能把噪声变成目标分布，中途却可能走不同的路。样本量增加后，一种方法即使越来越准确地学到了自己的速度场，为什么仍可能离指定的参考速度场更远？ |
 | 2026 | [Online Class Posteriors for Interpretable and Controllable Discrete Diffusion](2026-online-class-posteriors.md) | [PDF](../../pdfs/generative-models/2026-online-class-posteriors.pdf) | 离散扩散逐步生成 token 时，需要跟踪当前样本属于指定类别的概率，以解释生成轨迹，并按多个条件控制生成。摘要 |
 
 ## 跨主题阅读

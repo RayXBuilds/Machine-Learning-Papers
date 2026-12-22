@@ -26,7 +26,7 @@ Browse subtopics within each field, use the full-library year index, or follow a
 | [Deep Learning & Representation Learning](papers/deep-learning/README.md) | Training, initialization, optimization, self-supervised representations and efficient architectures | 15 | 3 |
 | [Computer Vision](papers/computer-vision/README.md) | Image classification, detection, tracking, human motion, visual encoders | 12 | 7 |
 | [Natural Language Processing & Large Language Models](papers/nlp/README.md) | Text, sequences, language models, retrieval augmentation, adaptation, alignment | 16 | 15 |
-| [Generative Models](papers/generative-models/README.md) | Energy models, VAEs, GANs, autoregression, diffusion, flows and world models | 13 | 0 |
+| [Generative Models](papers/generative-models/README.md) | Energy models, VAEs, GANs, autoregression, diffusion, flows and world models | 15 | 0 |
 | [Multimodal Learning](papers/multimodal/README.md) | Image–text alignment, captioning and cross-modal representations | 6 | 0 |
 | [Reinforcement Learning & Decision-Making](papers/reinforcement-learning/README.md) | Policy and value learning, bandits, planning | 14 | 6 |
 | [Graph Learning & Network Analysis](papers/graph-learning/README.md) | Graph neural networks, community detection, link mining | 8 | 9 |
@@ -36,9 +36,9 @@ Browse subtopics within each field, use the full-library year index, or follow a
 | [Domain Applications](papers/applications/README.md) | Robotics, bioinformatics, finance, sustainability, business applications | 8 | 20 |
 | [Evaluation & Experimental Methods](papers/evaluation/README.md) | Experimental design, A/B testing, validation, metrics | 27 | 3 |
 
-As of December 21, 2026: **175 independent reading guides and 147 archived PDFs**. The PDFs include translations and technical documents, so the file count does not represent 147 distinct papers. Indexes and counts are maintained as new entries are added.
+As of December 22, 2026: **177 independent reading guides and 147 archived PDFs**. The PDFs include translations and technical documents, so the file count does not represent 147 distinct papers. Indexes and counts are maintained as new entries are added.
 
-<!-- pdf-count -->Guide PDFs: 175 files in the new collection, 0 guides linked to archived files, 0 entries without a local PDF. [PDF index](docs/pdf-index.md).
+<!-- pdf-count -->Guide PDFs: 177 files in the new collection, 0 guides linked to archived files, 0 entries without a local PDF. [PDF index](docs/pdf-index.md).
 
 ## Repository layout
 
@@ -65,7 +65,7 @@ PDF paths have changed. The [migration guide](docs/migration.md) provides a comp
 
 ## Ongoing maintenance
 
-The four historical batches added 72 guides. The [year index](docs/backfill/README.md) lists the counts and remaining gaps. On December 21 we added the original Deep SVDD paper and a study of training dynamics in deep one-class classification. The guides explain how to learn anomaly scores from normal examples and why training can lead to missed anomalies. [Daily guides and PDFs](docs/daily/2026/12/2026-12-21.md).
+The four historical batches added 72 guides. The [year index](docs/backfill/README.md) lists the counts and remaining gaps. On December 22 we added the original Flow Matching paper and a bias–variance analysis of diffusion models and flow matching. The guides cover how to learn velocity fields and how path choice and sample size affect estimation error. [Daily guides and PDFs](docs/daily/2026/12/2026-12-22.md).
 
 A Codex automation runs daily at **11:00 Beijing time (Asia/Shanghai, UTC+8)** to search for, verify, and select up to five machine learning papers or technical articles. New guides are stored by topic and linked from the [daily records](docs/daily/README.md). No empty record is created when there are no suitable additions. Scheduling is handled by the Codex task; this repository does not currently contain a GitHub Actions scheduler.
 

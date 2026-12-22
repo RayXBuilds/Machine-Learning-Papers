@@ -926,6 +926,15 @@
     "bytes": 9793005,
     "sha256": "8f65127c770a8e8994777010ed36dfcf64fc38f840042778eef7fe8ab2c12e10"
   },
+  "papers/generative-models/2023-flow-matching.md": {
+    "path": "pdfs/generative-models/2023-flow-matching.pdf",
+    "source_url": "https://arxiv.org/pdf/2210.02747v2",
+    "retrieved": "2026-12-22",
+    "version": "arXiv:2210.02747v2",
+    "pages": 28,
+    "bytes": 25147129,
+    "sha256": "5eeb39ba516396924aba4787452f9d0abdee88467a4d0c264d9f66cad0c5ee14"
+  },
   "papers/generative-models/2024-genie.md": {
     "path": "pdfs/generative-models/2024-genie.pdf",
     "source_url": "https://arxiv.org/pdf/2402.15391",
@@ -943,6 +952,15 @@
     "pages": 23,
     "bytes": 5728284,
     "sha256": "c0b560a099c17966bbb0bb293f6c8d295f4a5a5f47b5698b4f26bd2d0f793caa"
+  },
+  "papers/generative-models/2026-flow-matching-risk.md": {
+    "path": "pdfs/generative-models/2026-flow-matching-risk.pdf",
+    "source_url": "https://arxiv.org/pdf/2612.30701v1",
+    "retrieved": "2026-12-22",
+    "version": "arXiv:2612.30701v1",
+    "pages": 34,
+    "bytes": 2820319,
+    "sha256": "6738d91dc0d27d527f936cbc2584958e8468dcf3a8e1e27aff5fc7a343593323"
   },
   "papers/generative-models/2026-online-class-posteriors.md": {
     "path": "pdfs/generative-models/2026-online-class-posteriors.pdf",

@@ -4,7 +4,7 @@
 
 [全部主题](../README.md) · [年份导航](../../docs/years/README.md) · [学习路线](../../docs/reading-paths.md) · [首页](../../README.md)
 
-范围：图像分类、检测、跟踪、人体运动、视觉编码器。本主题 12 篇独立导读；按子方向分组，组内按归档年份升序排列。
+范围：图像分类、检测、跟踪、人体运动、视觉编码器。本主题 13 篇独立导读；按子方向分组，组内按归档年份升序排列。
 
 ## 局部特征与描述符
 
@@ -22,6 +22,7 @@
 | 2021 | [An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale](2021-vit.md) | [PDF](../../pdfs/computer-vision/2021-vit.pdf) | 如何将图像转换为 Transformer 可处理的序列？ |
 | 2022 | [Masked Autoencoders Are Scalable Vision Learners](2022-mae.md) | [PDF](../../pdfs/computer-vision/2022-mae.pdf) | 遮掉大部分图像块后，重建像素能否提供有效且高效的视觉预训练信号？ |
 | 2025 | [Perception Encoder: The best visual embeddings are not at the output of the network](2025-perception-encoder.md) | [PDF](../../pdfs/computer-vision/2025-perception-encoder.pdf) | 同一视觉编码器里，最适合全局检索和局部定位的特征是否来自同一层？ |
+| 2026 | [ConvNets Beat Transformers in Parameter-Matched Looped Vision Models](2026-looped-convnext.md) | [PDF](../../pdfs/computer-vision/2026-looped-convnext.pdf) | 卷积一次只能看到局部区域。重复使用同一组卷积模块，让远处的信息逐步传过来，能否在参数量有限时与使用全局自注意力的视觉模型竞争？ |
 
 ## 检测、分割与人体理解
 

@@ -287,6 +287,15 @@
     "bytes": 7357835,
     "sha256": "93fc083e9441a7a6d676570a7116b8b14b268bb0cd7a1eb89cc8c42cc1e27be5"
   },
+  "papers/computer-vision/2026-looped-convnext.md": {
+    "path": "pdfs/computer-vision/2026-looped-convnext.pdf",
+    "source_url": "https://arxiv.org/pdf/2612.37755v1",
+    "retrieved": "2026-12-23",
+    "version": "arXiv:2612.37755v1",
+    "pages": 30,
+    "bytes": 44681554,
+    "sha256": "fb728f4f9b9e4a35d5978477d0718abdf59830fb2e404fbbfe15238ed554e589"
+  },
   "papers/computer-vision/2026-pact.md": {
     "path": "pdfs/computer-vision/2026-pact.pdf",
     "source_url": "https://arxiv.org/pdf/2610.00451v3",
@@ -799,6 +808,15 @@
     "pages": 45,
     "bytes": 397775,
     "sha256": "a483f73549205c1928474f517cc1286e233410837c8be0e916e6befc89e9b14d"
+  },
+  "papers/foundations/2026-adaptive-loop-depth.md": {
+    "path": "pdfs/foundations/2026-adaptive-loop-depth.pdf",
+    "source_url": "https://arxiv.org/pdf/2612.36453v1",
+    "retrieved": "2026-12-23",
+    "version": "arXiv:2612.36453v1",
+    "pages": 46,
+    "bytes": 545969,
+    "sha256": "5ac4533cc9a4db8a7840630d0bf7c3523709fc1090edcdfbfaeb634c80f72794"
   },
   "papers/foundations/2026-banded-gaussian-processes.md": {
     "path": "pdfs/foundations/2026-banded-gaussian-processes.pdf",

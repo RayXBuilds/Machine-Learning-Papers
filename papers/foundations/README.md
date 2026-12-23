@@ -4,7 +4,7 @@
 
 [全部主题](../README.md) · [年份导航](../../docs/years/README.md) · [学习路线](../../docs/reading-paths.md) · [首页](../../README.md)
 
-范围：学习理论、优化、概率推断、图模型。本主题 10 篇独立导读；按子方向分组，组内按归档年份升序排列。
+范围：学习理论、优化、概率推断、图模型。本主题 11 篇独立导读；按子方向分组，组内按归档年份升序排列。
 
 ## 概率推断与图模型
 
@@ -25,6 +25,7 @@
 | 2011 | [Adaptive Subgradient Methods for Online Learning and Stochastic Optimization](2011-adagrad.md) | [PDF](../../pdfs/foundations/2011-adagrad.pdf) | 在线更新中，不同坐标的出现频率与梯度尺度相差很大，统一步长可能淹没稀有特征。 |
 | 2026 | [A Matching Lower Bound for Online Smooth Calibration](2026-online-smooth-calibration-lower-bound.md) | [PDF](../../pdfs/foundations/2026-online-smooth-calibration-lower-bound.pdf) | 序贯二元预测中，平滑校准误差用 Lipschitz 测试函数度量预测残差。论文研究面对自适应对手时，任何预测器都无法避免多大的误差。摘要 |
 | 2026 | [PAC Learning to Sample: On Computational Aspects of Language Generation](2026-pac-learning-to-sample.md) | [PDF](../../pdfs/foundations/2026-pac-learning-to-sample.pdf) | 设一个未知布尔规则定义了所有合法字符串，训练集只包含从中均匀抽取的正例。如果采样器总是重复某个合法串，它的输出每次都合法，却会漏掉几乎所有其他串。论文问的是，要让整个输出分布… |
+| 2026 | [When Does Looping Help? Adaptive Depth and Risk Reversal in Neural Networks](2026-adaptive-loop-depth.md) | [PDF](../../pdfs/foundations/2026-adaptive-loop-depth.pdf) | 假设真实关系接近一条直线，只有一点弯曲，观测值还带有噪声。反复调用同一个网络模块，可以在不增加独立参数的前提下拟合更复杂的曲线。什么时候它学到的是那一点弯曲，什么时候只是追着… |
 
 ## 跨主题阅读
 

@@ -161,6 +161,15 @@
     "bytes": 944793,
     "sha256": "52bc282c922a239134ee4d6f4367c58bf920a9bdd53acbb3b2aa3342e2bb7214"
   },
+  "papers/classical-ml/2018-umap.md": {
+    "path": "pdfs/classical-ml/2018-umap.pdf",
+    "source_url": "https://arxiv.org/pdf/1802.03426v3",
+    "retrieved": "2026-12-24",
+    "version": "arXiv:1802.03426v3",
+    "pages": 63,
+    "bytes": 7880321,
+    "sha256": "45ca6cfcd08d5808ab20b5cf53364d2b2d5ab19dca95a594f54af515a15421c3"
+  },
   "papers/classical-ml/2025-tabicl.md": {
     "path": "pdfs/classical-ml/2025-tabicl.pdf",
     "source_url": "https://arxiv.org/pdf/2502.05564",
@@ -169,6 +178,15 @@
     "pages": 31,
     "bytes": 4066189,
     "sha256": "22b3b112d8e2875edc4e1054073f354dc139594f1d2bfe38754592d49d96bc3e"
+  },
+  "papers/classical-ml/2026-intrinsic-dimension.md": {
+    "path": "pdfs/classical-ml/2026-intrinsic-dimension.pdf",
+    "source_url": "https://arxiv.org/pdf/2612.32285v1",
+    "retrieved": "2026-12-24",
+    "version": "arXiv:2612.32285v1",
+    "pages": 30,
+    "bytes": 7856150,
+    "sha256": "835f7034490042df4f3fda222068bb9a44d7adfc94973dc98147c1aefb2e30c6"
   },
   "papers/classical-ml/2026-ticl3.md": {
     "path": "pdfs/classical-ml/2026-ticl3.pdf",

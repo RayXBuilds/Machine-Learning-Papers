@@ -503,6 +503,15 @@
     "bytes": 30930829,
     "sha256": "aa464cfd59a428890190bea1065823a491a853478b4fb2a25f5eb44d442ce296"
   },
+  "papers/deep-learning/2022-ibot.md": {
+    "path": "pdfs/deep-learning/2022-ibot.pdf",
+    "source_url": "https://arxiv.org/pdf/2111.07832v3",
+    "retrieved": "2026-12-25",
+    "version": "arXiv:2111.07832v3",
+    "pages": 29,
+    "bytes": 15082717,
+    "sha256": "fdfe7d26e8721c160cde5b4105975fb7baa3133669d2145857eeaf4b863c463f"
+  },
   "papers/deep-learning/2024-mamba-2.md": {
     "path": "pdfs/deep-learning/2024-mamba-2.pdf",
     "source_url": "https://arxiv.org/pdf/2405.21060",
@@ -520,6 +529,15 @@
     "pages": 10,
     "bytes": 1555753,
     "sha256": "be8d7d109954d7f488fb8b94b4c6e14bfebdef68b0ca2af3b0c149cfeffbc1f7"
+  },
+  "papers/deep-learning/2026-positional-shortcuts.md": {
+    "path": "pdfs/deep-learning/2026-positional-shortcuts.pdf",
+    "source_url": "https://arxiv.org/pdf/2612.39544v1",
+    "retrieved": "2026-12-25",
+    "version": "arXiv:2612.39544v1",
+    "pages": 23,
+    "bytes": 14368842,
+    "sha256": "b2ee000e78a1efb9b7e6cee9855f3cd4b7750b91d04f99da69ff8a9f14fb8bf1"
   },
   "papers/deep-learning/2026-readam.md": {
     "path": "pdfs/deep-learning/2026-readam.pdf",

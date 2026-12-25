@@ -4,9 +4,9 @@
 
 [首页](../../README.md) · [主题目录](../../papers/README.md) · [学习路线](../reading-paths.md)
 
-全库 181 篇独立导读。归档年沿用各条目明确说明的会议、出版或预印本口径，并非统一的首次发表年份；具体版本差异请查看导读的“年份与版本”。收录日期和核实日期不用于论文年份排序。
+全库 183 篇独立导读。归档年沿用各条目明确说明的会议、出版或预印本口径，并非统一的首次发表年份；具体版本差异请查看导读的“年份与版本”。收录日期和核实日期不用于论文年份排序。
 
-[1958（1）](#year-1958) · [1967（1）](#year-1967) · [1977（1）](#year-1977) · [1982（1）](#year-1982) · [1984（1）](#year-1984) · [1986（2）](#year-1986) · [1988（1）](#year-1988) · [1992（1）](#year-1992) · [1995（1）](#year-1995) · [1996（1）](#year-1996) · [1997（1）](#year-1997) · [1998（1）](#year-1998) · [1999（1）](#year-1999) · [2000（1）](#year-2000) · [2001（1）](#year-2001) · [2002（1）](#year-2002) · [2003（2）](#year-2003) · [2004（2）](#year-2004) · [2005（1）](#year-2005) · [2006（2）](#year-2006) · [2007（1）](#year-2007) · [2008（2）](#year-2008) · [2009（1）](#year-2009) · [2010（4）](#year-2010) · [2011（2）](#year-2011) · [2012（3）](#year-2012) · [2013（3）](#year-2013) · [2014（6）](#year-2014) · [2015（8）](#year-2015) · [2016（5）](#year-2016) · [2017（8）](#year-2017) · [2018（7）](#year-2018) · [2019（4）](#year-2019) · [2020（8）](#year-2020) · [2021（9）](#year-2021) · [2022（5）](#year-2022) · [2023（9）](#year-2023) · [2024（7）](#year-2024) · [2025（6）](#year-2025) · [2026（59）](#year-2026)
+[1958（1）](#year-1958) · [1967（1）](#year-1967) · [1977（1）](#year-1977) · [1982（1）](#year-1982) · [1984（1）](#year-1984) · [1986（2）](#year-1986) · [1988（1）](#year-1988) · [1992（1）](#year-1992) · [1995（1）](#year-1995) · [1996（1）](#year-1996) · [1997（1）](#year-1997) · [1998（1）](#year-1998) · [1999（1）](#year-1999) · [2000（1）](#year-2000) · [2001（1）](#year-2001) · [2002（1）](#year-2002) · [2003（2）](#year-2003) · [2004（2）](#year-2004) · [2005（1）](#year-2005) · [2006（2）](#year-2006) · [2007（1）](#year-2007) · [2008（2）](#year-2008) · [2009（1）](#year-2009) · [2010（4）](#year-2010) · [2011（2）](#year-2011) · [2012（3）](#year-2012) · [2013（3）](#year-2013) · [2014（6）](#year-2014) · [2015（8）](#year-2015) · [2016（5）](#year-2016) · [2017（8）](#year-2017) · [2018（7）](#year-2018) · [2019（4）](#year-2019) · [2020（8）](#year-2020) · [2021（9）](#year-2021) · [2022（6）](#year-2022) · [2023（9）](#year-2023) · [2024（7）](#year-2024) · [2025（6）](#year-2025) · [2026（60）](#year-2026)
 
 <a id="year-1958"></a>
 
@@ -355,6 +355,7 @@
 | 主主题 | 论文与导读 |
 | --- | --- |
 | 计算机视觉 | [Masked Autoencoders Are Scalable Vision Learners](../../papers/computer-vision/2022-mae.md) |
+| 深度学习与表征学习 | [iBOT: Image BERT Pre-Training with Online Tokenizer](../../papers/deep-learning/2022-ibot.md) |
 | 生成模型 | [High-Resolution Image Synthesis with Latent Diffusion Models](../../papers/generative-models/2022-latent-diffusion.md) |
 | 机器学习系统 | [FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness](../../papers/ml-systems/2022-flashattention.md) |
 | 多模态学习 | [BLIP: Bootstrapping Language-Image Pre-training for Unified Vision-Language Understanding and Generation](../../papers/multimodal/2022-blip.md) |
@@ -428,6 +429,7 @@
 | 数据挖掘与数据管理 | [Understanding Deep One-Class Classification: A Training-Dynamics Viewpoint](../../papers/data-mining/2026-one-class-dynamics.md) |
 | 深度学习与表征学习 | [Invariance before structure: two modes of emergent compression in representation learning](../../papers/deep-learning/2026-earl-invariance-before-structure.md) |
 | 深度学习与表征学习 | [ReAdam: Reformulating Adam for Low-bit Quantization](../../papers/deep-learning/2026-readam.md) |
+| 深度学习与表征学习 | [When Where Obscures What: Positional Shortcuts in Masked Image Modeling](../../papers/deep-learning/2026-positional-shortcuts.md) |
 | 评估与实验方法 | [Auditing AI peer reviewers: a benchmark on real scientific papers](../../papers/evaluation/2026-auditing-ai-peer-reviewers.md) |
 | 评估与实验方法 | [Benchmark Gains in End-of-Turn Detection Only Partly Transfer: Seven Training Sources Tested on Independent Calls](../../papers/evaluation/2026-end-of-turn-transfer.md) |
 | 评估与实验方法 | [Discrimination, Calibration, and Ranking: A Unified Matrix Framework](../../papers/evaluation/2026-discrimination-calibration-ranking.md) |

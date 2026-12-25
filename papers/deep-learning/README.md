@@ -4,7 +4,7 @@
 
 [全部主题](../README.md) · [年份导航](../../docs/years/README.md) · [学习路线](../../docs/reading-paths.md) · [首页](../../README.md)
 
-范围：网络训练、初始化、优化、自监督表征与高效结构。本主题 15 篇独立导读；按子方向分组，组内按归档年份升序排列。
+范围：网络训练、初始化、优化、自监督表征与高效结构。本主题 17 篇独立导读；按子方向分组，组内按归档年份升序排列。
 
 ## 网络训练与优化
 
@@ -27,7 +27,9 @@
 | 2020 | [A Simple Framework for Contrastive Learning of Visual Representations](2020-simclr.md) | [PDF](../../pdfs/deep-learning/2020-simclr.pdf) | 如何通过增强视图和对比目标学习无标签视觉表示？ |
 | 2020 | [Momentum Contrast for Unsupervised Visual Representation Learning](2020-moco.md) | [PDF](../../pdfs/deep-learning/2020-moco.pdf) | 对比学习需要大量负例，如何避免字典大小被单次训练的批量限制？ |
 | 2021 | [Emerging Properties in Self-Supervised Vision Transformers](2021-dino.md) | [PDF](../../pdfs/deep-learning/2021-dino.pdf) | 缺乏类别标签时，视觉 Transformer 学到的表示是否保留物体区域信息？ |
+| 2022 | [iBOT: Image BERT Pre-Training with Online Tokenizer](2022-ibot.md) | [PDF](../../pdfs/deep-learning/2022-ibot.pdf) | 遮住一句话里的词，可以用原词作答案。遮住照片中的车灯，模型该预测像素、纹理，还是某种能反映部件含义的表示？  iBOT 研究如何在训练过程中学出图块的预测目标，省去单独训练图… |
 | 2026 | [Invariance before structure: two modes of emergent compression in representation learning](2026-earl-invariance-before-structure.md) | [PDF](../../pdfs/deep-learning/2026-earl-invariance-before-structure.pdf) | 不同参数的网络为何学到相似表征，这种一致性如何随任务学习形成？论文将表征对底层参数的不变性与其时间预测结构分别研究。摘要 |
+| 2026 | [When Where Obscures What: Positional Shortcuts in Masked Image Modeling](2026-positional-shortcuts.md) | [PDF](../../pdfs/deep-learning/2026-positional-shortcuts.pdf) | 让模型在两张照片里找出同一只眼睛。如果第二张照片里的狗向右平移，匹配点会跟着眼睛走，还是留在原来的画面位置？  作者把这个问题追溯到预训练。学生知道被遮图块的坐标，如果教师给… |
 
 ## 结构与效率
 

@@ -1484,6 +1484,15 @@
     "bytes": 1294898,
     "sha256": "e48e4c27e4dc9ffd50f531b69682da0a500ae9a8190c629aeff223b40b555306"
   },
+  "papers/recommender-systems/2023-tiger.md": {
+    "path": "pdfs/recommender-systems/2023-tiger.pdf",
+    "source_url": "https://arxiv.org/pdf/2305.05065v3",
+    "retrieved": "2026-12-26",
+    "version": "arXiv:2305.05065v3",
+    "pages": 17,
+    "bytes": 2412171,
+    "sha256": "2cfc961a1f403d060995e87d7291d0de2533496bda595a97f1fa5c28c713af35"
+  },
   "papers/recommender-systems/2024-hstu.md": {
     "path": "pdfs/recommender-systems/2024-hstu.pdf",
     "source_url": "https://arxiv.org/pdf/2402.17152",
@@ -1492,6 +1501,24 @@
     "pages": 26,
     "bytes": 1621291,
     "sha256": "e4f953031df9cd67514bee657a6a342b6bdaad2a8cc9fccb3b0c3ce8a74591cf"
+  },
+  "papers/recommender-systems/2026-gengr.md": {
+    "path": "pdfs/recommender-systems/2026-gengr.pdf",
+    "source_url": "https://arxiv.org/pdf/2612.40566v1",
+    "retrieved": "2026-12-26",
+    "version": "arXiv:2612.40566v1",
+    "pages": 11,
+    "bytes": 916605,
+    "sha256": "ee8c39d855b21fec554b4d4bdd30f3c5e6eb4625910974abbfca028fac8375f3"
+  },
+  "papers/recommender-systems/2026-lars-ntb.md": {
+    "path": "pdfs/recommender-systems/2026-lars-ntb.pdf",
+    "source_url": "https://arxiv.org/pdf/2612.41137v1",
+    "retrieved": "2026-12-26",
+    "version": "arXiv:2612.41137v1",
+    "pages": 13,
+    "bytes": 1315935,
+    "sha256": "463ef6a8cfd7bc19284ce0208c8d8775c1b6e6131f10271ef7a5310f4593ae78"
   },
   "papers/recommender-systems/2026-mm-san.md": {
     "path": "pdfs/recommender-systems/2026-mm-san.pdf",

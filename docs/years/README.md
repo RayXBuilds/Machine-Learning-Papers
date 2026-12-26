@@ -4,9 +4,9 @@
 
 [首页](../../README.md) · [主题目录](../../papers/README.md) · [学习路线](../reading-paths.md)
 
-全库 183 篇独立导读。归档年沿用各条目明确说明的会议、出版或预印本口径，并非统一的首次发表年份；具体版本差异请查看导读的“年份与版本”。收录日期和核实日期不用于论文年份排序。
+全库 186 篇独立导读。归档年沿用各条目明确说明的会议、出版或预印本口径，并非统一的首次发表年份；具体版本差异请查看导读的“年份与版本”。收录日期和核实日期不用于论文年份排序。
 
-[1958（1）](#year-1958) · [1967（1）](#year-1967) · [1977（1）](#year-1977) · [1982（1）](#year-1982) · [1984（1）](#year-1984) · [1986（2）](#year-1986) · [1988（1）](#year-1988) · [1992（1）](#year-1992) · [1995（1）](#year-1995) · [1996（1）](#year-1996) · [1997（1）](#year-1997) · [1998（1）](#year-1998) · [1999（1）](#year-1999) · [2000（1）](#year-2000) · [2001（1）](#year-2001) · [2002（1）](#year-2002) · [2003（2）](#year-2003) · [2004（2）](#year-2004) · [2005（1）](#year-2005) · [2006（2）](#year-2006) · [2007（1）](#year-2007) · [2008（2）](#year-2008) · [2009（1）](#year-2009) · [2010（4）](#year-2010) · [2011（2）](#year-2011) · [2012（3）](#year-2012) · [2013（3）](#year-2013) · [2014（6）](#year-2014) · [2015（8）](#year-2015) · [2016（5）](#year-2016) · [2017（8）](#year-2017) · [2018（7）](#year-2018) · [2019（4）](#year-2019) · [2020（8）](#year-2020) · [2021（9）](#year-2021) · [2022（6）](#year-2022) · [2023（9）](#year-2023) · [2024（7）](#year-2024) · [2025（6）](#year-2025) · [2026（60）](#year-2026)
+[1958（1）](#year-1958) · [1967（1）](#year-1967) · [1977（1）](#year-1977) · [1982（1）](#year-1982) · [1984（1）](#year-1984) · [1986（2）](#year-1986) · [1988（1）](#year-1988) · [1992（1）](#year-1992) · [1995（1）](#year-1995) · [1996（1）](#year-1996) · [1997（1）](#year-1997) · [1998（1）](#year-1998) · [1999（1）](#year-1999) · [2000（1）](#year-2000) · [2001（1）](#year-2001) · [2002（1）](#year-2002) · [2003（2）](#year-2003) · [2004（2）](#year-2004) · [2005（1）](#year-2005) · [2006（2）](#year-2006) · [2007（1）](#year-2007) · [2008（2）](#year-2008) · [2009（1）](#year-2009) · [2010（4）](#year-2010) · [2011（2）](#year-2011) · [2012（3）](#year-2012) · [2013（3）](#year-2013) · [2014（6）](#year-2014) · [2015（8）](#year-2015) · [2016（5）](#year-2016) · [2017（8）](#year-2017) · [2018（7）](#year-2018) · [2019（4）](#year-2019) · [2020（8）](#year-2020) · [2021（9）](#year-2021) · [2022（6）](#year-2022) · [2023（10）](#year-2023) · [2024（7）](#year-2024) · [2025（6）](#year-2025) · [2026（62）](#year-2026)
 
 <a id="year-1958"></a>
 
@@ -375,6 +375,7 @@
 | 多模态学习 | [Sigmoid Loss for Language Image Pre-Training](../../papers/multimodal/2023-siglip.md) |
 | 自然语言处理与大语言模型 | [Direct Preference Optimization: Your Language Model is Secretly a Reward Model](../../papers/nlp/2023-dpo.md) |
 | 自然语言处理与大语言模型 | [Robust Speech Recognition via Large-Scale Weak Supervision](../../papers/nlp/2023-whisper.md) |
+| 推荐系统 | [Recommender Systems with Generative Retrieval](../../papers/recommender-systems/2023-tiger.md) |
 | 强化学习与决策 | [Safety-Gymnasium: A Unified Safe Reinforcement Learning Benchmark](../../papers/reinforcement-learning/2023-safety-gymnasium.md) |
 
 <a id="year-2024"></a>
@@ -467,6 +468,8 @@
 | 自然语言处理与大语言模型 | [Reducing Representational Interference in Retrieval Embeddings with Trainable Prefix Tokens](../../papers/nlp/2026-dump-retrieval-prefix-tokens.md) |
 | 自然语言处理与大语言模型 | [S-EDL: Eliciting Self-Evidence from Sequence Likelihoods for Semantic Calibration of LLMs](../../papers/nlp/2026-s-edl.md) |
 | 推荐系统 | [Dataset Recommendation for Heterogeneous and Dynamic Scholarly Graphs via Multimodal Representation Learning](../../papers/recommender-systems/2026-mm-san.md) |
+| 推荐系统 | [Generalizable Generative Recommendation with Relationship-Aware Code Indices](../../papers/recommender-systems/2026-gengr.md) |
 | 推荐系统 | [Neighborhood-Based Collaborative Filtering Bandits](../../papers/recommender-systems/2026-neighborhood-bandits.md) |
 | 推荐系统 | [ReflectRec: Cycle-Consistency Preference Verification for LLM-based Recommendation](../../papers/recommender-systems/2026-reflectrec.md) |
+| 推荐系统 | [Shared Sparse Semantic IDs for Autoregressive and Parallel Generative Recommendation](../../papers/recommender-systems/2026-lars-ntb.md) |
 | 强化学习与决策 | [Accelerating Safe Reinforcement Learning with Massive Parallelism](../../papers/reinforcement-learning/2026-massively-parallel-safe-rl.md) |

@@ -4,7 +4,7 @@
 
 [全部主题](../README.md) · [年份导航](../../docs/years/README.md) · [学习路线](../../docs/reading-paths.md) · [首页](../../README.md)
 
-范围：协同过滤、矩阵分解、ALS、神经推荐。本主题 10 篇独立导读；按子方向分组，组内按归档年份升序排列。
+范围：协同过滤、矩阵分解、ALS、神经推荐。本主题 13 篇独立导读；按子方向分组，组内按归档年份升序排列。
 
 ## 协同过滤与交互建模
 
@@ -22,8 +22,11 @@
 
 | 归档年 | 论文与导读 | PDF | 阅读问题 |
 | --- | --- | --- | --- |
+| 2023 | [Recommender Systems with Generative Retrieval](2023-tiger.md) | [PDF](../../pdfs/recommender-systems/2023-tiger.pdf) | 一双新跑鞋还没有点击记录，推荐模型怎样借用其他跑鞋的交互数据？TIGER 给每件商品编一串有含义的短码，让相似商品可以共用其中一部分。 |
 | 2024 | [Actions Speak Louder than Words: Trillion-Parameter Sequential Transducers for Generative Recommendations](2024-hstu.md) | [PDF](../../pdfs/recommender-systems/2024-hstu.pdf) | 用户历史由大量异构、稀疏且不断变化的事件组成，如何让推荐质量随计算规模提升？ |
+| 2026 | [Generalizable Generative Recommendation with Relationship-Aware Code Indices](2026-gengr.md) | [PDF](../../pdfs/recommender-systems/2026-gengr.pdf) | 模型预测下一位商品编码时，编号 42 和 43 可能代表很不相似的向量。怎样让相近的编号确实指向相关内容，进而让一次点击为其他候选提供学习信号？ |
 | 2026 | [ReflectRec: Cycle-Consistency Preference Verification for LLM-based Recommendation](2026-reflectrec.md) | [PDF](../../pdfs/recommender-systems/2026-reflectrec.pdf) | 语言模型生成的用户偏好描述能否忠实反映交互历史？论文为推荐流程增加可检查的中间信号，避免直接信任偏好文本。会议摘要 |
+| 2026 | [Shared Sparse Semantic IDs for Autoregressive and Parallel Generative Recommendation](2026-lars-ntb.md) | [PDF](../../pdfs/recommender-systems/2026-lars-ntb.pdf) | 假设许多热门商品的编码都以同样两位开头，生成模型要到最后才能区分它们。能否保留商品内容的表示，同时把这些商品分到不同的前缀下？ |
 
 ## 科研资源推荐
 

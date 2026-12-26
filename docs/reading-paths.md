@@ -116,8 +116,9 @@
 7. [BPR: Bayesian Personalized Ranking from Implicit Feedback](../papers/recommender-systems/2009-bpr.md)（2009，推荐系统）
 8. [Neural Collaborative Filtering](../papers/recommender-systems/2017-ncf.md)（2017，推荐系统）
 9. [LightGCN: Simplifying and Powering Graph Convolution Network for Recommendation](../papers/recommender-systems/2020-lightgcn.md)（2020，推荐系统）
-10. [Actions Speak Louder than Words: Trillion-Parameter Sequential Transducers for Generative Recommendations](../papers/recommender-systems/2024-hstu.md)（2024，推荐系统）
-11. [ReflectRec: Cycle-Consistency Preference Verification for LLM-based Recommendation](../papers/recommender-systems/2026-reflectrec.md)（2026，推荐系统）
+10. [Recommender Systems with Generative Retrieval](../papers/recommender-systems/2023-tiger.md)（2023，推荐系统）
+11. [Actions Speak Louder than Words: Trillion-Parameter Sequential Transducers for Generative Recommendations](../papers/recommender-systems/2024-hstu.md)（2024，推荐系统）
+12. [ReflectRec: Cycle-Consistency Preference Verification for LLM-based Recommendation](../papers/recommender-systems/2026-reflectrec.md)（2026，推荐系统）
 
 ## 强化学习与机器人
 
